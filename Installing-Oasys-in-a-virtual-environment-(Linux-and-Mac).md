@@ -15,7 +15,9 @@ Type "help", "copyright", "credits" or "license" for more information.`
 >>> exit()
 ```
 to install: 
+```
 sudo apt-get install python3-pyqt4
+```
 
 * pip: Test: enter the command  pip3:
 ```
@@ -24,11 +26,11 @@ pip3
 Usage:   
   pip <command> [options]
  ...
-
+```
 to install: 
+```
 sudo apt-get install python3-pip
 sudo pip3 install pip --upgrade
-
 ```
 * virtualenv: Test: enter the command virtualenv:
 ```
@@ -36,8 +38,9 @@ virtualenv
 You must provide a DEST_DIR
 Usage: virtualenv [OPTIONS] DEST_DIR
 ...
-
+```
 to install:
+```
 sudo pip3 install virtualenv
 ```
 * git: Test: enter the command git:
@@ -47,13 +50,21 @@ usage: git [--version] [--help] [-C <path>] [-c name=value]
 ...
 ```
 to install: 
+```
 sudo apt-get update
 sudo apt-get install git 
+```
 
 * other prerequisites
 
-for matplolib: sudo apt-get install libfreetype6-dev
-for scipy:     sudo apt-get install libblas-dev liblapack-dev libatlas-base-dev gfortran
+for matplolib: 
+```
+sudo apt-get install libfreetype6-dev
+```
+for scipy:     
+```
+sudo apt-get install libblas-dev liblapack-dev libatlas-base-dev gfortran
+```
 
 ## 2) Download the installation scripts into a new directory where oasys is going to be installed (example OASYS_VE): 
 ```
