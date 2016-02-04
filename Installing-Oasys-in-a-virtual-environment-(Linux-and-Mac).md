@@ -14,7 +14,7 @@ Type "help", "copyright", "credits" or "license" for more information.`
 >>> import PyQt4
 >>> exit()
 ```
-    to install: 
+to install: 
 ```
 sudo apt-get install python3-pyqt4
 ```
