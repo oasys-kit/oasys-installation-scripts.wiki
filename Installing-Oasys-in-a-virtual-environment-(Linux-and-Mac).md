@@ -16,7 +16,7 @@ Type "help", "copyright", "credits" or "license" for more information.`
 ```
 to install: 
 ```
-sudo apt-get install python3-pyqt4 python-qt4-dev
+sudo apt-get install python3-pyqt4
 ```
 
 * pip: Test: enter the command  pip3:
