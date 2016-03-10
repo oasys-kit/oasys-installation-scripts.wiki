@@ -14,7 +14,7 @@ Type "help", "copyright", "credits" or "license" for more information.`
 >>> import PyQt4
 >>> exit()
 ```
-to install: 
+to install (linux debian+ubuntu): 
 ```
 sudo apt-get install python3-pyqt4
 ```
@@ -27,7 +27,7 @@ Usage:
   pip <command> [options]
  ...
 ```
-to install: 
+to install (linux debian+ubuntu): 
 ```
 sudo apt-get install python3-pip
 sudo pip3 install pip --upgrade
@@ -39,7 +39,7 @@ You must provide a DEST_DIR
 Usage: virtualenv [OPTIONS] DEST_DIR
 ...
 ```
-to install:
+to install (linux debian+ubuntu):
 ```
 sudo pip3 install virtualenv
 ```
@@ -49,7 +49,7 @@ git
 usage: git [--version] [--help] [-C <path>] [-c name=value]
 ...
 ```
-to install: 
+to install (linux debian+ubuntu): 
 ```
 sudo apt-get update
 sudo apt-get install git 
@@ -57,19 +57,19 @@ sudo apt-get install git
 
 * other prerequisites
 
-for matplolib: 
+for matplolib (linux debian+ubuntu): 
 ```
 sudo apt-get install libfreetype6-dev
 ```
-for scipy:     
+for scipy (linux debian+ubuntu):     
 ```
 sudo apt-get install libblas-dev liblapack-dev libatlas-base-dev gfortran
 ```
-for xraylib:     
+for xraylib (linux debian+ubuntu):     
 ```
 sudo apt-get install swig
 ```
-for PyMca:
+for PyMca (linux debian+ubuntu):
 ```
 sudo apt-get update
 sudo apt-get install build-essential libgl1-mesa-dev libglu1-mesa-dev
@@ -92,7 +92,13 @@ cd ./OASYS_VE
 Hope that it works. If not, continue reading.
 
 
-## 5) Troubleshooting
+## 5) Update Oasys
+From time to time, or at developers' request you can update Oasys (in fact it deletes and reinstall only the basic Oasys components: oasys1, shadowOui, srxraylib and shadow3):
+```
+./update_oasys.sh
+```
+
+## 6) Troubleshooting
 
 Try this: 
 ```
