@@ -1,5 +1,5 @@
 
-You need: An account in the nice cluster. 
+You need: An account in the NICE cluster. 
 
 * From any terminal connect to the scisoft13 machine using your user and password. Then start the oasys script:
 
