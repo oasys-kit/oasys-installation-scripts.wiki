@@ -4,7 +4,7 @@ You need: An account in the nice cluster.
 * From any terminal connect to the scisoft13 machine using your user and password. Then start the oasys script:
 
 ```
-ssh -X srio@scisoft13
+ssh -X your_username@scisoft13
 
 /scisoft/XRayOptics/OASYS_VE_SCISOFT13/start_oasys.sh
 ```
