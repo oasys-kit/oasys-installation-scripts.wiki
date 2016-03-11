@@ -14,6 +14,7 @@ Create new Oasys machine
 ========================
 Start Virtual Box. Click the "New" button, and fill the fields as follows:
 
+
 Start the virtual machine
 =========================
 
