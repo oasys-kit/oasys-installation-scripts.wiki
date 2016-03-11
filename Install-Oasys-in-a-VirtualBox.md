@@ -8,11 +8,26 @@ Install Oracle VirtualBox from https://www.virtualbox.org/wiki/Downloads
 
 Download Oasys image
 ====================
-Download the image of the virtual machine with Oasys:  /tmp_14_days/srio/OasysVB.dvi into your machine (make a local copy, avoid access it remotely). It is a very large file (~6 GB)
+Download (copy) the image of the virtual machine with Oasys ( /tmp_14_days/srio/OasysVB.dvi ) in your machine (make a local copy, avoid access it remotely). It is a very large file (~6 GB)
 
 Create new Oasys machine
 ========================
 Start Virtual Box. Click the "New" button, and fill the fields as follows:
 
-Capture 1
+Start the virtual machine
+=========================
 
+Open the session in the virtual machine
+=======================================
+You should be automatically loged in, after the virtual machine has started. Be patient, it can take a while.
+
+If for any reason the session is logged out, one should see that screen:
+
+Enter user1 as username and user1 as password.
+
+Stop the virtual machine
+========================
+
+Tips and Tricks
+===============
+Activate the Clipboard to be able to copy/paste back and forth from your local computer. 
