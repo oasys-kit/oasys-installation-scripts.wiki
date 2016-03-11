@@ -14,21 +14,35 @@ Create new Oasys machine
 ========================
 Start Virtual Box. Click the "New" button, and fill the fields as follows:
 
+[[VBimages/new.png]]
+
+In the memoy size, select about half of your total memory:
+
+[[VBimages/memory_size.png]]
+
+Select an existing disk, and browse the file you have previously downloaded:
+
+[[VBimages/hard_disk.png]]
+
+That's it. You have your new virtual machine ready. However, before starting do these two things: 
+In Settings-Display, select the maximum memory for your display:
+
+[[VBimages/display.png]]
+
+And allow copy/paste. In Settings-General-Advanced select:
+
+[[VBimages/copypaste.png]]
 
 Start the virtual machine
 =========================
+Select the Oasys virtual machine and click "Show":
 
-Open the session in the virtual machine
-=======================================
+[[VBimages/globalview.png]]
+
 You should be automatically loged in, after the virtual machine has started. Be patient, it can take a while.
 
 If for any reason the session is logged out, one should see that screen:
 
 Enter user1 as username and user1 as password.
 
-Stop the virtual machine
-========================
-
-Tips and Tricks
-===============
-Activate the Clipboard to be able to copy/paste back and forth from your local computer. 
+ 
