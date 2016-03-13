@@ -19,4 +19,4 @@ Linux Users
 Windows users
 =============
 Oasys does not yet run in Windows, for the time being the only solution is: 
-- Install Oasys in a linux VirtualBox
+- Install Oasys in a linux VirtualBox. See: https://github.com/srio/oasys-installation-scripts/wiki/Install-Oasys-in-a-VirtualBox
