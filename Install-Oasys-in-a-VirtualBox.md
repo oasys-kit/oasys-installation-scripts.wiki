@@ -41,8 +41,8 @@ Select the Oasys virtual machine and click "Show":
 
 You should be automatically loged in, after the virtual machine has started. Be patient, it can take a while.
 
-If for any reason the session is logged out, one should see that screen:
+If for any reason the session is logged out, or if you want to install additional software packages:
 
-Enter user1 as username and user1 as password.
+Enter _user1_ as username and _user1_ as password.
 
  
