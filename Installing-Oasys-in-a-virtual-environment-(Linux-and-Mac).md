@@ -129,7 +129,7 @@ and I did:
 ```
 cd bottlechest
 rm -rf build
-python setup.pu build
+python setup.py build
 ...
 python setup.py install
 cd ..
