@@ -35,14 +35,7 @@ cd ./OASYS_VE
 ```
 Hope that it works. If not, continue reading.
 
-
-## 6) Update Oasys
-From time to time, or at developers' request you can update Oasys (in fact it deletes and reinstall only the basic Oasys components: oasys1, shadowOui, srxraylib and shadow3):
-```
-./update_oasys.sh
-```
-
-## 7) Troubleshooting
+## 6) Troubleshooting
 
 Try this: 
 ```
@@ -50,9 +43,17 @@ source ./oasys1env/bin/activate
 python test_import_all.py
 ```
 
-If it fails to import something, it will tell you where to go. Try to do the installation manually. 
+If it fails to import something, it will tell you where to go. Try to do the installation manually until no more errors appear.  
 
-Then try again:
+
+## 7) If wanted, create a desktop icon to start Oasys. In linux (Oasys+Ubuntu):
 ```
-python test_import_all.py
+./create_desktop_application.sh
 ```
+
+## 8) Update Oasys
+From time to time, or at developers' request you can update Oasys (in fact it deletes and reinstall only the basic Oasys components: oasys1, shadowOui, srxraylib and shadow3):
+```
+./update_oasys.sh
+```
+
