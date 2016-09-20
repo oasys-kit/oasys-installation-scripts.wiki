@@ -7,7 +7,7 @@ There are several options:
 Mac Users
 =========
  
-- Install the binary bundle, containing everything you need without altering your system python. You have binary packages for Macos X (Mountain Lion and Yosemite) at: http://ftp.esrf.eu/pub/scisoft/Oasys/
+- Install the binary bundle, containing everything you need without altering your system python. You have binary packages for Mac Os X at: http://ftp.esrf.eu/pub/scisoft/Oasys/
 - Install Oasys from sources, giving access of all Oasys power for creating your own scripts and applications. Follow the instructions here: https://github.com/srio/oasys-installation-scripts/wiki/Installing-Oasys-in-a-virtual-environment-(Linux-and-Mac)
 - Install Oasys in a linux VirtualBox: not of high interest, but it also works 
 
