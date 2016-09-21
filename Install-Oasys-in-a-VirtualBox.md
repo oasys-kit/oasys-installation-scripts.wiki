@@ -16,7 +16,7 @@ Start Virtual Box. Click the "New" button, and fill the fields as follows:
 
 [[VBimages/new.png]]
 
-**If VirtualBox is only showing 32 bit versions in the Version list make sure:**
+**_WINDOWS ONLY_: If VirtualBox is only showing 32 bit versions in the Version list make sure:**
 * Your Host OS is 64-bits
 * The Hyper-V platform is disabled in your Windows Feature list.
 * Intel Virtualization Technology and VT-d are both enabled in the BIOS
