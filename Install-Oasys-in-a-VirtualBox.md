@@ -48,6 +48,6 @@ You should be automatically loged in, after the virtual machine has started. Be 
 
 If for any reason the session is logged out, or if you want to install additional software packages:
 
-Enter _user1_ as username and _user1_ as password.
+Enter _oasys_ as username and _oasys_ as password.
 
  
