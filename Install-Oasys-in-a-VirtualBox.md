@@ -8,7 +8,7 @@ Install Oracle VirtualBox from https://www.virtualbox.org/wiki/Downloads
 
 Download Oasys image
 ====================
-Download (copy) the image of the virtual machine with Oasys ( /tmp_14_days/srio/Oasys-Ubuntu.vdi  or http://ftp.esrf.eu/pub/scisoft/Oasys/Oasys-Ubuntu.vdi ) in your machine (make a local copy, avoid access it remotely). It is a very large file (~12 GB).
+Download (copy) the image of the virtual machine with Oasys ( http://ftp.esrf.eu/pub/scisoft/Oasys/Oasys-Ubuntu.vdi ) in your machine (make a local copy, avoid access it remotely). It is a very large file (~12 GB).
 
 Create new Oasys machine
 ========================
