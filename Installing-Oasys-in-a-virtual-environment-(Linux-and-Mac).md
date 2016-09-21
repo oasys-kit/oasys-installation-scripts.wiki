@@ -12,8 +12,10 @@ sudo apt-get update
 sudo apt-get install git 
 ```
 
-## 2) Download the installation scripts into a new directory where oasys is going to be installed (example OASYS_VE): 
+## 2) Download the installation scripts into a new directory where oasys is going to be installed (example /home/<user>/OASYS_VE):
+ 
 ```
+cd ~
 git clone https://github.com/srio/oasys-installation-scripts OASYS_VE
 ```
 
@@ -52,8 +54,7 @@ If it fails to import something, it will tell you where to go. Try to do the ins
 ```
 
 ## 8) Update Oasys
-From time to time, or at developers' request you can update Oasys (in fact it deletes and reinstall only the basic Oasys components: oasys1, shadowOui, srxraylib and shadow3):
+From time to time, or at developers' request you can update Oasys (in fact it deletes and reinstall only the basic Oasys components: oasys1, srxraylib and shadow3):
 ```
 ./update_oasys.sh
 ```
-
