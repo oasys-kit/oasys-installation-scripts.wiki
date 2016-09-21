@@ -12,8 +12,7 @@ sudo apt-get update
 sudo apt-get install git 
 ```
 
-## 2) Download the installation scripts into a new directory where oasys is going to be installed 
-## (example /home/`<user>`/OASYS_VE):
+## 2) Download the installation scripts into a new directory where oasys is going to be installed (example /home/`<user>`/OASYS_VE):
  
 ```
 cd ~
