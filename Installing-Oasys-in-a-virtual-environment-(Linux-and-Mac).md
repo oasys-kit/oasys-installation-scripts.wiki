@@ -50,7 +50,7 @@ If it fails to import something, it will tell you where to go. Try to do the ins
 
 ## 7) If wanted, create a desktop icon to start Oasys. In linux (Oasys+Ubuntu):
 ```
-./create_desktop_application.sh
+sudo ./create_desktop_application.sh
 ```
 
 ## 8) Update Oasys
