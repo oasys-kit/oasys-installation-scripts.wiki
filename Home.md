@@ -15,6 +15,7 @@ Linux Users
 ===========
 - Install Oasys from sources (recommended). Follow the instructions here: https://github.com/srio/oasys-installation-scripts/wiki/Installing-Oasys-in-a-virtual-environment-(Linux-and-Mac)
 - Install Oasys in VirtualBox (may be easier to install, but redundant and less performant)
+- Alternative script using miniconda can be obtained from https://github.com/prjemian/ShadowOui_support
 
 Windows users
 =============
