@@ -33,6 +33,7 @@ cd ./OASYS_VE/Release\ 1.0/
 
 ## 5) Start oasys:
 ````
+cd ..
 ./start_oasys.sh
 ```
 Hope that it works. If not, continue reading.
@@ -50,6 +51,5 @@ If it fails to import something, it will tell you where to go. Try to do the ins
 
 ## 7) If wanted, create a desktop icon to start Oasys. In linux (Oasys+Ubuntu):
 ```
-cd ..
 sudo ./create_desktop_application.sh
 ```
