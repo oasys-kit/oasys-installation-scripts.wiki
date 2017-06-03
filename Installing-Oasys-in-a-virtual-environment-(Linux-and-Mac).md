@@ -53,10 +53,3 @@ If it fails to import something, it will tell you where to go. Try to do the ins
 cd ..
 sudo ./create_desktop_application.sh
 ```
-
-## 8) Update Oasys
-From time to time, or at developers' request you can update Oasys (in fact it deletes and reinstall only the basic Oasys components: oasys1, srxraylib and shadow3):
-```
-cd ./Developers
-./update_oasys.sh
-```
