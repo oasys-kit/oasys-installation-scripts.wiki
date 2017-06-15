@@ -25,6 +25,11 @@ git clone https://github.com/srio/oasys-installation-scripts OASYS_VE
 cd ./OASYS_VE/Release\ 1.0/
 ./prepare_installation.sh
 ```
+Answer all questions. Approve the license. Confirm the installation directory of miniconda (~/miniconda3). Accept to prepend the Miniconda3 install location to PATH in ~/.bashrc (you may delete it manually afterwards).
+Then:
+```
+source ~/.bashrc
+```
 
 ## 4) Launch the installation script (cross fingers and go for a coffee):
 ```
@@ -37,20 +42,15 @@ cd ./OASYS_VE/Release\ 1.0/
 cd ..
 ./start_oasys.sh
 ```
-Hope that it works. If not, continue reading.
 
-## 6) Troubleshooting
 
-Try this: 
+## 6) Install the oasys applications (ShadowOui, etc.)
+From the oasys application, install the Add-ons. Alternatively, install them with pip:
 ```
 source ./oasys1env/bin/activate
-python test_import_all.py
-```
+pip install OASYS1-ShadowOui
+pip install OASYS1-XOPPY
+pip install OASYS1-WISE
+pip install OASYS1-XRayServer
 
-If it fails to import something, it will tell you where to go. Try to do the installation manually until no more errors appear.  
 
-
-## 7) If wanted, create a desktop icon to start Oasys. In linux (Oasys+Ubuntu):
-```
-sudo ./create_desktop_application.sh
-```
