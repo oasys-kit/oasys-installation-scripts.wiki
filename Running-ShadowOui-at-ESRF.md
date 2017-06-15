@@ -6,6 +6,10 @@ You need: An account in the NICE cluster.
 ```
 ssh -X your_username@rnice
 ```
+It is recommended (but not necessary) that you open an oar interactive session. This will give you dedicated computer resources so your simulations will run much faster: 
+```
+oarsub -I -l nodes=1/cpu=1/core=8,walltime=10:00:00
+```
 
 Then start oasys:
 ```
