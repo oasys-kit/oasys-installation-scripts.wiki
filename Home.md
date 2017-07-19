@@ -2,8 +2,7 @@ Welcome to the oasys-installation-scripts wiki!
 ===============================================
 This wiki is for instructions of how to install Oasys in your system.
 
-Oasys 1.0 has moved from beta to final release! Please upgrade your experience with Oasys by installing this release. 
-Oasys 1 Beta and Oasys 1.0 cannot coexist in the same environment, then it is highly recommended to uninstall the beta release before/after installing the final one.
+**Oasys 1.0 has moved from beta to final release! Please upgrade your experience with Oasys by installing this release. Oasys 1 Beta and Oasys 1.0 cannot coexist in the same environment, then it is highly recommended to uninstall the beta release before/after installing the final one.**
  
 There are several options: 
 
