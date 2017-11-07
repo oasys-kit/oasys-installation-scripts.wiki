@@ -22,7 +22,7 @@ git clone https://github.com/srio/oasys-installation-scripts OASYS_ENV
 ## 3) Some dependencies needed by some packages require administrator privileges to install. To install in linux (debian+ubuntu):
 
 ```
-cd ./OASYS_VE/Release\ 1.0/
+cd ./OASYS_ENV/Release\ 1.0/
 ./prepare_installation.sh
 ```
 Answer all questions. Approve the license. Confirm the installation directory of miniconda (~/miniconda3). Accept to prepend the Miniconda3 install location to PATH in ~/.bashrc (you may delete it manually afterwards).
