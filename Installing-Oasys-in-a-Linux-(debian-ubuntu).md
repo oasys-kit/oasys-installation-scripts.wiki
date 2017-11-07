@@ -12,11 +12,11 @@ sudo apt-get update
 sudo apt-get install git 
 ```
 
-## 2) Download the installation scripts into a new directory where oasys is going to be installed (example /home/`<user>`/OASYS_VE):
+## 2) Download the installation scripts into a new directory where oasys is going to be installed (example /home/`<user>`/OASYS_ENV):
  
 ```
 cd ~
-git clone https://github.com/srio/oasys-installation-scripts OASYS_VE
+git clone https://github.com/srio/oasys-installation-scripts OASYS_ENV
 ```
 
 ## 3) Some dependencies needed by some packages require administrator privileges to install. To install in linux (debian+ubuntu):
@@ -33,7 +33,7 @@ source ~/.bashrc
 
 ## 4) Launch the installation script (cross fingers and go for a coffee):
 ```
-./install_oasys1_using_virtual_environment.sh
+./install_oasys1.sh
 ```
 
 ## 5) Start oasys:
@@ -45,12 +45,11 @@ cd ..
 
 
 ## 6) Install the oasys applications (ShadowOui, etc.)
-From the oasys application, install the Add-ons. Alternatively, install them with pip:
+From the oasys application, install the Add-ons. 
+Alternatively, but discouraged, it is possible to install them with pip:
 ```
-source ./oasys1env/bin/activate
-pip install OASYS1-ShadowOui
-pip install OASYS1-XOPPY
-pip install OASYS1-WISE
-pip install OASYS1-XRayServer
-
+~/miniconda3/bin/python3 -m pip install OASYS1-ShadowOui --upgrade
+~/miniconda3/bin/python3 -m pip install OASYS1-XOPPY --upgrade
+~/miniconda3/bin/python3 -m pip install OASYS1-WISE --upgrade
+~/miniconda3/bin/python3 -m pip install OASYS1-XRayServer --upgrade
 
