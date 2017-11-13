@@ -50,4 +50,10 @@ If for any reason the session is logged out, or if you want to install additiona
 
 Enter _oasys_ as username and _oasys_ as password.
 
+Create a shared folder with the Windows file system
+=========================
+
+Follow instructions at this link:
+
+https://www.htpcbeginner.com/mount-virtualbox-shared-folder-on-ubuntu-linux/
  
