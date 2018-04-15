@@ -9,3 +9,5 @@ To fix the problem you have different solutions (see http://www.youtube.com/watc
 ```
 xattr -cr /Applications/Oasys1.1.app/
 ```
+
+Then, you should be able to run the application normally.
