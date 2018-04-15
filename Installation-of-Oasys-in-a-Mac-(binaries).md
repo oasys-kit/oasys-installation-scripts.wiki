@@ -6,4 +6,6 @@ N.B. since MacOSX Sierra (10.12), after installing and running the application f
 
 To fix the problem you have different solutions (see http://www.youtube.com/watch?v=6FF1c_7lnGo and http://www.youtube.com/watch?v=lIsYMgagJz4), but the simplest is to open a terminal (/Applications/Utilities/Terminal.app) and type the following command:
 
+```
 xattr -cr /Applications/Oasys1.1.app
+```
