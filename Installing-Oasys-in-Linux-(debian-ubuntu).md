@@ -16,7 +16,7 @@ sudo apt-get install git
  
 ```
 cd ~
-git clone https://github.com/srio/oasys-installation-scripts OASYS_ENV
+git clone https://github.com/oasys-kit/oasys-installation-scripts OASYS_ENV
 ```
 
 ## 3) Some dependencies needed by some packages require administrator privileges to install. To install in linux (debian+ubuntu):
