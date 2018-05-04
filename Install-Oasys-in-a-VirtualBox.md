@@ -22,7 +22,7 @@ Create new Oasys machine
 ========================
 Start Virtual Box. Click the "New" button, and fill the fields as follows:
 
-[[VBimages/new.png]]
+
 
 **(_WINDOWS ONLY_) If VirtualBox is only showing 32 bit versions in the Version list make sure:**
 * Your Host OS is 64-bits
