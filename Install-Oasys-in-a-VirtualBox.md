@@ -22,20 +22,16 @@ Create new Oasys machine
 ========================
 Start Virtual Box. Click the "New" button, and fill the fields as follows:
 
-![VBImages/new.png](/Users/admin/Desktop/Screenshots/new.png)
+[[VBimages/new.png]]
 
 **(_WINDOWS ONLY_) If VirtualBox is only showing 32 bit versions in the Version list make sure:**
 * Your Host OS is 64-bits
 * The Hyper-V platform is disabled in your Windows Feature list.
 * Intel Virtualization Technology and VT-d are both enabled in the BIOS
 
-In the memoy size, select about half of your total memory:
-
-[[VBimages/memory_size.png]]
-
-Select an existing disk, and browse the file you have previously downloaded:
-
-[[VBimages/hard_disk.png]]
+1. Name: Oasys-Ubuntu
+2. Memory size: select about half of your total memory.
+3. Select: "Use existing virtual hard disk file", and browse the file you have previously downloaded:
 
 That's it. You have your new virtual machine ready. However, before starting do these two things: 
 In Settings-Display, select the maximum memory for your display:
