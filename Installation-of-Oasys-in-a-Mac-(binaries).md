@@ -1,6 +1,6 @@
 You have binary packages for MacOs X at: 
 
-http://ftp.esrf.eu/pub/scisoft/Oasys/Oasys1.1.dmg
+http://ftp.esrf.eu/pub/scisoft/Oasys/Oasys1.1.dmg \
 (OSX <= 10.9) http://ftp.esrf.eu/pub/scisoft/Oasys/Oasys1.1_OSX10.8.dmg
 
 or
