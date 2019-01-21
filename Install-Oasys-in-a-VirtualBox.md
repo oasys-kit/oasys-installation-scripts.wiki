@@ -10,7 +10,7 @@ Install Ubuntu 18.04 LTS
 ====================
 Install Ubuntu from http://releases.ubuntu.com/18.04/
 At the end of the installation, check the system for updates and update all the suggested applications/libraries.
-Open a terminal and type: 
+Finally, open a terminal and type: 
 ```
 sudo apt-get update
 ```
