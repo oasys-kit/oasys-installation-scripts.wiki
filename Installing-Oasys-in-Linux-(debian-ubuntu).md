@@ -19,19 +19,13 @@ cd ~
 git clone https://github.com/oasys-kit/oasys-installation-scripts OASYS_ENV
 ```
 
-## 3) Remove or rename any previous Miniconda-based installation of Oasys: 
+## 3) Remove any previous Miniconda-based installation of Oasys: 
 
 ```
 rm -fR ~/miniconda3
 ```
 
-or
-
-```
-mv ~/miniconda3 ~/miniconda3_OLD
-```
-
-## 3) Some dependencies needed by some packages require administrator privileges to install. To install in linux (debian+ubuntu):
+## 4) Some dependencies needed by some packages require administrator privileges to install. To install in linux (debian+ubuntu):
 
 ```
 cd ./OASYS_ENV/Release_1.1/VirtualEnvironment
@@ -39,12 +33,12 @@ cd ./OASYS_ENV/Release_1.1/VirtualEnvironment
 ```
 Answer yes to all questions. 
 
-## 4) Launch the installation script (cross fingers and go for a coffee):
+## 5) Launch the installation script (cross fingers and go for a coffee):
 ```
 ./install_oasys1_VE.sh
 ```
 
-## 5) Start oasys:
+## 6) Start oasys:
 
 ```
 cd ../..
@@ -52,7 +46,7 @@ cd ../..
 ```
 
 
-## 6) Install the oasys applications (ShadowOui, etc.)
+## 7) Install the oasys applications (ShadowOui, etc.)
 From the oasys application, install the Add-ons. 
 Alternatively, but discouraged, it is possible to install them with pip:
 ```
