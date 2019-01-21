@@ -19,6 +19,18 @@ cd ~
 git clone https://github.com/oasys-kit/oasys-installation-scripts OASYS_ENV
 ```
 
+## 3) Remove or rename any previous Miniconda-based installation of Oasys: 
+
+```
+rm -fR ~/miniconda3
+```
+
+or
+
+```
+mv ~/miniconda3 ~/miniconda3_OLD
+```
+
 ## 3) Some dependencies needed by some packages require administrator privileges to install. To install in linux (debian+ubuntu):
 
 ```
