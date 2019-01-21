@@ -9,7 +9,7 @@ This wiki is for instructions of how to install Oasys in your system.
 
 ### **_Oasys 1 Beta and/or Oasys 1.0 cannot coexist with Oasys 1.1 in the same environment, then it is highly recommended to uninstall the beta or older release before/after installing the final one._**
 
-### **_LINUX USERS: Oasys 1.1 on Miniconda is now deprecated. Reinstall it by using the Virtual Environment installation scripts_** 
+### **_LINUX USERS: Oasys 1.1 on Miniconda is now deprecated. Reinstall it by using the Virtual Environment installation scripts._** 
 
 There are several options: 
 
