@@ -13,5 +13,5 @@ At the end of the installation, check the system for updates and update all the 
 
 Install Oasys
 ========================
-Follow the instructions for Linux installation in this Wiki
+Follow the instructions for Linux installation in this Wiki: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installing-Oasys-in-Linux-(debian-ubuntu)
  
