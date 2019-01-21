@@ -1,4 +1,4 @@
-You can run Oasys by running virtualbox in your computer (of any type) and load all Oasys necessary modules bundled into a virtual linux system. This needs to install Oracle VirtualBox in your machine, and download and load the Oasys box in it. This is working for all machines (Windows, Mac and Linux), but it has special interest for users that want to run Oasys in Windows, because the native Oasys and dependences are not yet ready for Windows. 
+You can run Oasys by running virtualbox in your computer (of any type) and load all Oasys necessary modules bundled into a virtual linux system. This needs to install Oracle VirtualBox in your machine, and install Oasys in it. This is working for all machines (Windows, Mac and Linux), but it has special interest for users that want to run Oasys in Windows, because the native Oasys and dependences are not yet ready for Windows. 
 
 Please follow these steps: 
 
