@@ -1,6 +1,6 @@
 
 
-Oasys will be soon available under Windows. Now, **ONLY FOR ALPHA TESTERS** we provide here the instructions to install it using the anaconda environment. If installed, please take into account that version is highly unstable and things will change a lot, therefore you may require periodic fullre-installations. If you are invited to be a alpha-tester, or volunteer to do it, please follow these steps.
+Oasys will be soon available under Windows. Now, **ONLY FOR ALPHA TESTERS** we provide here the instructions to install it using the anaconda environment. If installed, please take into account that version is highly unstable and things will change a lot, therefore you may require periodic full re-installations. If you are invited to be a alpha-tester, or volunteer to do it, please follow these steps.
 
 
 Install Anaconda3
