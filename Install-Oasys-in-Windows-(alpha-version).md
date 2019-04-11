@@ -1,23 +1,46 @@
 
 
-You can run Oasys by running virtualbox in your computer (of any type) and load all Oasys necessary modules bundled into a virtual linux system. This needs to install Oracle VirtualBox in your machine, and install Oasys in it. This is working for all machines (Windows, Mac and Linux), but it has special interest for users that want to run Oasys in Windows, because the native Oasys and dependences are not yet ready for Windows. 
+Oasys will be soon available under Windows. Now, **ONLY FOR ALPHA TESTERS** we provide here the instructions to install it using the anaconda environment. If installed please take into account that version is highly inestable and things will change a lot, therefore you may requite periodic complete re-installations. If you are invited to be a alpha-tester, or volunteer to do it, please follow these steps.
 
-Please follow these steps: 
 
-Install VirtualBox
-==================
-Install Oracle VirtualBox from https://www.virtualbox.org/wiki/Downloads
+Install Anaconda3
+=================
+From the anaconda web site, download the file Anaconda3-2018.12-Windows-x86_64.exe and install it into the directory C:\anaconda3
 
-Install Ubuntu 18.04 LTS
-====================
-Install Ubuntu from http://releases.ubuntu.com/18.04/
-At the end of the installation, check the system for updates and update all the suggested applications/libraries.
-Finally, open a terminal and type: 
-```
-sudo apt-get update
-```
+Then in your Windows menu, Start->Anaconda-Prompt
+
+All the actions needed and the launch of Oasys will be done from this command terminal
+
 
 Install Oasys
-========================
-Follow the instructions for Linux installation in this Wiki: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installing-Oasys-in-Linux-(debian-ubuntu)
- 
+==============
+Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_oasys_windows.bat and run it from your home directory. 
+
+```
+install_oasys_windows.bat
+```
+
+Or, better, copy and paste every command into your terminal and watch that there are no errors. 
+
+After that, you should be able to start Oasys (without add-ons) from the command line: 
+```
+python -m oasys.canvas -l4 --force-discovery
+```
+
+Please do not upgrade or install add-ons with the Oasys menu. For the moment only manual installation is possible (see next step)
+
+Install Add-Ons
+===============
+Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_addons_windows.bat and run it from your home directory. 
+```
+install_addons_windows.bat
+```
+
+Or, better, copy and paste every command into your terminal and watch that there are no errors. 
+
+After that, you should be able to start Oasys with all the addons from the command line: 
+```
+python -m oasys.canvas -l4 --force-discovery
+```
+
+Please do not upgrade or install add-ons with the Oasys menu. Only manual installation is possible.
