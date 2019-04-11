@@ -1,6 +1,6 @@
 
 
-Oasys will be soon available under Windows. Now, **ONLY FOR ALPHA TESTERS** we provide here the instructions to install it using the anaconda environment. If installed please take into account that version is highly inestable and things will change a lot, therefore you may requite periodic complete re-installations. If you are invited to be a alpha-tester, or volunteer to do it, please follow these steps.
+Oasys will be soon available under Windows. Now, **ONLY FOR ALPHA TESTERS** we provide here the instructions to install it using the anaconda environment. If installed, please take into account that version is highly unstable and things will change a lot, therefore you may require periodic fullre-installations. If you are invited to be a alpha-tester, or volunteer to do it, please follow these steps.
 
 
 Install Anaconda3
@@ -9,7 +9,7 @@ From the anaconda web site, download the file Anaconda3-2018.12-Windows-x86_64.e
 
 Then in your Windows menu, Start->Anaconda-Prompt
 
-All the actions needed and the launch of Oasys will be done from this command terminal
+All the actions needed and the launch of Oasys will be done from this command terminal.
 
 
 Install Oasys
@@ -27,7 +27,7 @@ After that, you should be able to start Oasys (without add-ons) from the command
 python -m oasys.canvas -l4 --force-discovery
 ```
 
-Please do not upgrade or install add-ons with the Oasys menu. For the moment only manual installation is possible (see next step)
+IMPORTANT: Please do not upgrade or install add-ons with the Oasys menu. For the moment only manual installation is possible (see next step)
 
 Install Add-Ons
 ===============
