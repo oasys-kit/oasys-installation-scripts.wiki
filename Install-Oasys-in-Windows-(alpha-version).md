@@ -5,7 +5,7 @@ Oasys will be soon available under Windows. Now, **ONLY FOR ALPHA TESTERS** we p
 
 Install Anaconda3
 =================
-From the anaconda web site, download the file Anaconda3-2018.12-Windows-x86_64.exe and install it into the directory C:\anaconda3
+From the anaconda web site, download the file https://repo.anaconda.com/archive/Anaconda3-2018.12-Windows-x86_64.exe and install it into the directory C:\anaconda3 (very slow, anaconda installs tons of gigas)
 
 Then in your Windows menu, Start->Anaconda-Prompt
 
