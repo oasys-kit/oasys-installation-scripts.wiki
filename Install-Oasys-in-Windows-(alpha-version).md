@@ -31,12 +31,12 @@ IMPORTANT: Please do not upgrade or install add-ons with the Oasys menu. For the
 
 Install Add-Ons
 ===============
-Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_addons_windows.bat and run it from your home directory. 
+Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_addons_windows.bat 
 ```
 install_addons_windows.bat
 ```
 
-Or, better, copy and paste every command into your terminal and watch that there are no errors. 
+Copy and paste every command into your terminal and watch that there are no errors. At this moment some of the installations may need your interactive answer. 
 
 After that, you should be able to start Oasys with all the addons from the command line: 
 ```
@@ -44,3 +44,13 @@ python -m oasys.canvas -l4 --force-discovery
 ```
 
 Please do not upgrade or install add-ons with the Oasys menu. Only manual installation is possible.
+
+Get an icon
+===========
+
+You can create a shortcut in your desktop (Right click->New->Create shortcut), then edit parameters (Right click->Properties), enter the target: 
+```
+c:\anaconda3\Scripts\activate.bat & python -m oasys.canvas
+```
+You can also "Change icon" to something fancy. You can download free icons from internet. I have chosen a nice palm from here: https://www.iconfinder.com/icons/70875/palm_tree_icon (Download the "ico" format). 
+  
