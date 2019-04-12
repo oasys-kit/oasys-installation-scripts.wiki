@@ -31,12 +31,9 @@ IMPORTANT: Please do not upgrade or install add-ons with the Oasys menu. For the
 
 Install Add-Ons
 ===============
-Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_addons_windows.bat 
-```
-install_addons_windows.bat
-```
+Download or open this file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_addons_windows.bat 
 
-Copy and paste every command into your terminal and watch that there are no errors. At this moment some of the installations may need your interactive answer. 
+Copy and paste every command into your terminal and watch that there are no errors (at this moment some of the installations may need your interactive answer). 
 
 After that, you should be able to start Oasys with all the addons from the command line: 
 ```
