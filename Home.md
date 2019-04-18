@@ -26,5 +26,8 @@ Linux Users
 
 Windows users
 =============
-Oasys does not yet run in Windows, for the time being the only solution is: 
+
+An alpha version of Oasys under Windows is now available for test: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Windows-(alpha-version)
+
+Official Oasys does not yet run in Windows, for the time being the solution is: 
 - Install Oasys in a linux VirtualBox. See: https://github.com/srio/oasys-installation-scripts/wiki/Install-Oasys-in-a-VirtualBox
