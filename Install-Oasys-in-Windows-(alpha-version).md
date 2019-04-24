@@ -3,14 +3,17 @@
 Oasys will be soon available under Windows. Now, **ONLY FOR ALPHA TESTERS** we provide here the instructions to install it using the anaconda environment. If installed, please take into account that version is highly unstable and things will change a lot, therefore you may require periodic full re-installations. If you are invited to be a alpha-tester, or volunteer to do it, please follow these steps.
 
 
-Install Anaconda3
-=================
-From the anaconda web site, download the file https://repo.anaconda.com/archive/Anaconda3-2018.12-Windows-x86_64.exe and install it into the directory C:\anaconda3 (very slow, anaconda installs tons of gigas)
+Install miniconda3 (64 bits)
+============================
+From the anaconda web site, download the file https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe and install it into the directory C:\miniconda3 (keep other options as recommended)
 
-Then in your Windows menu, Start->Anaconda-Prompt
+Then in your Windows menu, Start->Command-Prompt
 
-All the actions needed and the launch of Oasys will be done from this command terminal.
+All the actions needed and the launch of Oasys will be done from this command terminal. Enter:
 
+```
+c:\miniconda3\Scripts\activate.bat
+```
 
 Install Oasys
 ==============
@@ -47,7 +50,7 @@ Get an icon
 
 You can create a shortcut in your desktop (Right click->New->Create shortcut), then edit parameters (Right click->Properties), enter the target: 
 ```
-c:\anaconda3\Scripts\activate.bat & python -m oasys.canvas
+c:\miniconda3\Scripts\activate.bat & python -m oasys.canvas
 ```
 You can also "Change icon" to something fancy. You can download free icons from internet. I have chosen a nice palm from here: https://www.iconfinder.com/icons/70875/palm_tree_icon (Download the "ico" format). 
   
