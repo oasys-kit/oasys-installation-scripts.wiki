@@ -16,20 +16,18 @@ c:\miniconda3\Scripts\activate.bat
 
 Install Oasys
 ==============
-Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_oasys_windows.bat and run it from your home directory. 
+Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_oasys_windows.bat and run it from your home directory.  
 
 ```
 install_oasys_windows.bat
 ```
 
-Or, better, copy and paste every command into your terminal and watch that there are no errors. 
+Or, better, copy and paste every command (or all together) into your terminal and watch that there are no errors. 
 
 After that, you should be able to start Oasys (without add-ons) from the command line: 
 ```
 python -m oasys.canvas -l4 --force-discovery
 ```
-
-IMPORTANT: Please do not upgrade or install add-ons with the Oasys menu. For the moment only manual installation is possible (see next step)
 
 Install Add-Ons
 ===============
