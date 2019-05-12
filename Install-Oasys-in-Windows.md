@@ -16,7 +16,7 @@ c:\miniconda3\Scripts\activate.bat
 
 Install Oasys
 ==============
-Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_oasys_windows.bat and run it from your home directory.  
+Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Developers/Windows/install_oasys_windows.bat and run it: 
 
 ```
 install_oasys_windows.bat
@@ -31,7 +31,7 @@ python -m oasys.canvas -l4 --force-discovery
 
 Install Add-Ons
 ===============
-In the OASYS menu, select Options->Add-ons
+In the OASYS menu, select Options->Add-ons. Do not install X-ray Server (not yet working).
 
 Get an icon
 ===========
