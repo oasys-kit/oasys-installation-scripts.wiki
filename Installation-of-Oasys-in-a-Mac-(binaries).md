@@ -1,4 +1,4 @@
-You have binary packages for MacOSX >= 10.10 at: 
+You have binary packages for MacOSX >= 10.12 at: 
 
 * ESRF Server: http://ftp.esrf.eu/pub/scisoft/Oasys/Oasys1.1.dmg 
 * ANL-APS Server: https://anl.box.com/v/oasysmacdownload
