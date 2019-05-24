@@ -41,7 +41,6 @@ Answer yes to all questions.
 ## 6) Start oasys:
 
 ```
-cd ../..
 ./start_oasys_VE.sh
 ```
 
