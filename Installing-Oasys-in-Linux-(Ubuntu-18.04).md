@@ -48,12 +48,3 @@ cd ../..
 
 ## 7) Install the oasys applications (ShadowOui, etc.)
 From the oasys application, install the Add-ons. 
-Alternatively, but discouraged, it is possible to install them with pip:
-```
-source ~/oasys1env/bin/activate start
-
-python -m pip install OASYS1-ShadowOui --upgrade
-python -m pip install OASYS1-XOPPY --upgrade
-python -m pip install OASYS1-XRayServer --upgrade
-python -m pip install OASYS1-SRW --upgrade
-```
