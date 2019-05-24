@@ -53,3 +53,7 @@ To make Oasys easier to launch, and available as an application, run the followi
 ```
 sudo ./create_desktop_application_VE.sh
 ```
+
+Oasys will appear in the list of applications as follow:
+
+/Users/lrebuffi/Desktop/Screenshots/Screen Shot 2019-05-24 at 3.34.48 PM.png
