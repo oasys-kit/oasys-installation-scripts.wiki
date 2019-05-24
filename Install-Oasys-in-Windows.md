@@ -40,5 +40,5 @@ You can create a shortcut in your desktop (Right click->New->Create shortcut), t
 ```
 c:\miniconda3\Scripts\activate.bat & python -m oasys.canvas
 ```
-You can also "Change icon" to something fancy. You can download free icons from the internet. I have chosen a nice palm tree from here: https://www.iconfinder.com/icons/70875/palm_tree_icon (Download the "ico" format). 
+You can also "Change icon" to the original Oasys icon by downloading: /Users/lrebuffi/Documents/Workspace/Oasys/oasys-installation-scripts/oasys_icon.png
   
