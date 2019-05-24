@@ -28,7 +28,7 @@ rm -fR ~/miniconda3
 ## 4) Some dependencies needed by some packages require administrator privileges to install. To install in linux (debian+ubuntu):
 
 ```
-cd ./OASYS_ENV/Release_1.1/VirtualEnvironment
+cd ./OASYS_ENV/Release_1.1/Linux
 ./prepare_installation_VE.sh
 ```
 Answer yes to all questions. 
