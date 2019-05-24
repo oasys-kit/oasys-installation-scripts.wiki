@@ -57,3 +57,7 @@ sudo ./create_desktop_application_VE.sh
 Oasys will appear in the list of applications as follow:
 
 [[images/ubuntu1.png]]
+
+and could be added to the Favorites:
+
+[[images/ubuntu2.png]]
