@@ -17,12 +17,10 @@ Mac Users
 =========
  
 - Install the binary bundle, containing everything you need without altering your system python. See: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installation-of-Oasys-in-a-Mac-(binaries)
-- Install Oasys in a linux VirtualBox: not of high interest, but it also works 
 
 Linux Users
 ===========
 - Install Oasys via scripts (recommended). Follow the instructions here: https://github.com/srio/oasys-installation-scripts/wiki/Installing-Oasys-in-Linux-(debian-ubuntu)
-- Install Oasys in VirtualBox (may be easier to install, but redundant and less performant)
 
 Windows users
 =============
