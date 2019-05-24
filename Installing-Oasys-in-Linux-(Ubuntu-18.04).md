@@ -44,6 +44,12 @@ Answer yes to all questions.
 ./start_oasys_VE.sh
 ```
 
-
 ## 7) Install the oasys applications (ShadowOui, etc.)
 From the oasys application, install the Add-ons. 
+
+## 8) Create Desktop Application
+To make Oasys easier to launch, and available as an application, run the following command:
+
+```
+sudo ./create_desktop_application_VE.sh
+```
