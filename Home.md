@@ -22,4 +22,4 @@ Linux Users
 Windows users
 =============
 
-- Install Oasys via script (recommended). Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Windows
+- Install Oasys via script (recommended). Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Windows-10
