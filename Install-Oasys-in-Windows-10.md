@@ -1,6 +1,6 @@
 
 
-Oasys is now available under Windows. Please find here the instructions to install it using the miniconda environment. 
+Oasys is now available under Windows 10. Please find here the instructions to install it using the miniconda environment. 
 
 Install miniconda3 (64 bits)
 ============================
