@@ -1,6 +1,6 @@
 You have binary packages for MacOSX >= 10.12 at: 
 
- # * ESRF Server: http://ftp.esrf.eu/pub/scisoft/Oasys/Oasys1.1.dmg 
+<!--- * ESRF Server: http://ftp.esrf.eu/pub/scisoft/Oasys/Oasys1.1.dmg --->
 * ANL-APS Server: https://anl.box.com/v/oasys12macdownload
 
 ****N.B. After installing and running the application for the first time, a popup with the message: "Oasys1.1 is damaged and can't be opened. You should move it to the trash." could appear.****
