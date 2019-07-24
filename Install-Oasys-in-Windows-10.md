@@ -16,7 +16,7 @@ c:\miniconda3\Scripts\activate.bat
 
 Install Oasys
 ==============
-Download the file https://raw.githubusercontent.com/oasys-kit/oasys-installation-scripts/master/Release_1.1/Windows/install_oasys_windows.bat and run it: 
+Download the file https://github.com/oasys-kit/oasys-installation-scripts/Release_1.2/Windows/install_oasys_windows.bat and run it: 
 
 ```
 install_oasys_windows.bat
