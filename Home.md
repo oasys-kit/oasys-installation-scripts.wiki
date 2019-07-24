@@ -16,7 +16,7 @@ Linux Users
 ===========
 - Install Oasys via scripts (recommended). Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installing-Oasys-in-Linux-(Ubuntu-18.04)
 
-### **_Oasys 1.1 on Miniconda is now deprecated. Reinstall it by using the Virtual Environment installation scripts._** 
+### **_Oasys 1.2 on Miniconda is now deprecated. Reinstall it by using the Virtual Environment installation scripts._** 
 
 
 Windows users
