@@ -40,5 +40,5 @@ You can create a shortcut in your desktop (Right click->New->Create shortcut), t
 ```
 c:\miniconda3\Scripts\activate.bat & python -m oasys.canvas
 ```
-You can also "Change icon" to the Oasys icon by downloading: https://github.com/oasys-kit/oasys-installation-scripts/blob/master/oasys.png
+You can also "Change icon" to the Oasys icon by downloading: https://github.com/oasys-kit/oasys-installation-scripts/blob/master/oasys.ico
   
