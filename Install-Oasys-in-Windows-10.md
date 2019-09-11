@@ -16,13 +16,13 @@ c:\miniconda3\Scripts\activate.bat
 
 Install Oasys
 ==============
-Download the file https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Release_1.2/Windows/install_oasys_windows.bat and run it: 
+run in the command terminal: 
 
 ```
-install_oasys_windows.bat
-```
+conda install -c conda-forge xraylib=3.3.0
 
-Or, better, copy and paste every command (or all together) into your terminal and watch that there are no errors. 
+pip install oasys1
+```
 
 After that, you should be able to start Oasys (without add-ons) from the command line: 
 ```
