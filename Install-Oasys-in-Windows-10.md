@@ -16,7 +16,7 @@ c:\miniconda3\Scripts\activate.bat
 
 Install Oasys
 ==============
-run in the command terminal: 
+Run in the command terminal: 
 
 ```
 conda install -c conda-forge xraylib=3.3.0
