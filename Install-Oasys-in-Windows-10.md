@@ -42,7 +42,9 @@ c:\miniconda3\Scripts\activate.bat & python -m oasys.canvas
 ```
 You can also "Change icon" to the Oasys icon by downloading: https://github.com/oasys-kit/oasys-installation-scripts/blob/master/oasys.ico or use what picture you like for the icon.
 
-Note
-====
-The high resolution of computer display may cause some problem to run Oasys. The solution is to downgrade the resolution to 1920x1080
+Notes
+=====
+
+- The high resolution of computer display may cause some problem to run Oasys. The solution is to downgrade the resolution to 1920x1080
+- These instructions also work well for Windows 7 
   
