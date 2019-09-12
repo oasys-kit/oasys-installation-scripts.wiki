@@ -4,9 +4,9 @@ Oasys is now available under Windows 10. Please find here the instructions to in
 
 Install miniconda3 (64 bits)
 ============================
-From the anaconda web site, download the file https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe and install it into the directory C:\miniconda3 (keep other options as recommended)
+From the anaconda web site, download the file https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe and install it (right click on the downloaded file and "Run as administrator"). Change the installation to directory C:\miniconda3 (keep other options as recommended)
 
-Then in your Windows menu, Start->Command-Prompt
+Open command prompt terminal: in your Windows menu, Start->Command-Prompt, or at window search, type "cmd".
 
 All the actions needed and the launch of Oasys will be done from this command terminal. Enter:
 
@@ -40,5 +40,9 @@ You can create a shortcut in your desktop (Right click->New->Create shortcut), t
 ```
 c:\miniconda3\Scripts\activate.bat & python -m oasys.canvas
 ```
-You can also "Change icon" to the Oasys icon by downloading: https://github.com/oasys-kit/oasys-installation-scripts/blob/master/oasys.ico
+You can also "Change icon" to the Oasys icon by downloading: https://github.com/oasys-kit/oasys-installation-scripts/blob/master/oasys.ico or use what picture you like for the icon.
+
+Note
+====
+The high resolution of computer display may cause some problem to run Oasys. The solution is to downgrade the resolution to 1920x1080
   
