@@ -47,10 +47,11 @@ Notes
 
 - High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
 
-1 - Right-click ```c:\miniconda3\python.exe``` and select "Properties"
-2 - Click "Change high DPI settings"
-3 - Check "Override high DPI scaling behavior" and select "System (Enhanced)"
-4 - Click Ok and then Ok or Apply.
+
+1. Right-click ```c:\miniconda3\python.exe``` and select "Properties"
+2. Click "Change high DPI settings"
+3. Check "Override high DPI scaling behavior" and select "System (Enhanced)"
+4. Click Ok and then Ok or Apply.
 
 - These instructions also work well for Windows 7 
   
