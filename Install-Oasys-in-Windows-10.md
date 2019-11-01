@@ -53,5 +53,7 @@ Notes
 3. Check "Override high DPI scaling behavior" and select "System (Enhanced)"
 4. Click Ok and then Ok or Apply.
 
+[[images/windows_high_dpi.png]]
+
 - These instructions also work well for Windows 7 
   
