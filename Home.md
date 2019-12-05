@@ -14,10 +14,10 @@ Mac Users
 
 Linux Users
 ===========
-- Install Oasys via scripts (recommended). Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installing-Oasys-in-Linux-(Ubuntu-18.04)
+- Debian/Ubuntu: Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installing-Oasys-in-Linux-(Ubuntu-18.04)
+- Red Hat: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Linux-Red-Hat-7
 
-### **_Oasys 1.2 on Miniconda is now deprecated. Reinstall it by using the Virtual Environment installation scripts._** 
-
+### **_Oasys 1.2 for Ubuntu on Miniconda is temporarily deprecated. Reinstall it by using the Virtual Environment installation scripts._** 
 
 Windows users
 =============
