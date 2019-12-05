@@ -26,7 +26,7 @@ python -m pip install oasys1
 ## 3) Install the oasys applications (ShadowOui, etc.)
 From the oasys application, install the Add-ons. 
 
-## 8) Launch application
+## 4) Launch the application
 From a Terminal, run the following command:
 
 ```
