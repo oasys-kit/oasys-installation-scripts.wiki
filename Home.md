@@ -14,8 +14,8 @@ Mac Users
 
 Linux Users
 ===========
-- Debian/Ubuntu: Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installing-Oasys-in-Linux-(Ubuntu-18.04)
-- Red Hat: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Linux-Red-Hat-7
+- Debian/Ubuntu - Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installing-Oasys-in-Linux-(Ubuntu-18.04)
+- Red Hat - Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Linux-Red-Hat-7
 
 ### **_Oasys 1.2 for Ubuntu on Miniconda is temporarily deprecated. Reinstall it by using the Virtual Environment installation scripts._** 
 
