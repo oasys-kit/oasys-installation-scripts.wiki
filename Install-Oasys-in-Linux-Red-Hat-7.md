@@ -23,12 +23,12 @@ conda install -c conda-forge xraylib=3.3.0
 python -m pip install oasys1
 ```
 
-## 3) Install the oasys applications (ShadowOui, etc.)
-From the oasys application, install the Add-ons. 
-
-## 4) Launch the application
+## 3) Launch the application
 From a Terminal, run the following command:
 
 ```
 ~/Miniconda3/bin/python -m oasys.canvas
 ```
+
+## 4) Install the oasys applications (ShadowOui, etc.)
+From the oasys application, install the Add-ons. 
