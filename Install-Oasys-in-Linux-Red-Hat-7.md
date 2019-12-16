@@ -6,7 +6,7 @@ The file is an executable, but the download process could remove this attribute.
 
 ```
 cd ~/Downloads/
-chmod +x ./Miniconda3-latest-MacOSX-x86_64.sh
+chmod +x ./Miniconda3-latest-Linux-x86_64.sh
 ```
 
 ## 2) Install pre-requisites and Oasys in Miniconda 
