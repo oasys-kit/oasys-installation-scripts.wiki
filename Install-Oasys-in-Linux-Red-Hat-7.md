@@ -14,13 +14,9 @@ chmod +x ./Miniconda3-4.7.12.1-Linux-x86_64.sh
 ```
 cd ~/Miniconda3/bin
 
-python -m pip install numpy --upgrade
-python -m pip install scipy --upgrade
-python -m pip install matplotlib --upgrade
-
 conda install -c conda-forge xraylib=3.3.0
 
-python -m pip install oasys1
+./python -m pip install oasys1
 ```
 
 ## 3) Launch the application
