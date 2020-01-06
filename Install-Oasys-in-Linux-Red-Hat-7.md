@@ -1,12 +1,12 @@
 ## 1) Install Miniconda3 in your user home directory: 
 
-download end execute the file: https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+download end execute the file: https://repo.continuum.io/miniconda/Miniconda3-4.7.12.1-Linux-x86_64.sh
 
 The file is an executable, but the download process could remove this attribute. In case, restore it with the following command:
 
 ```
 cd ~/Downloads/
-chmod +x ./Miniconda3-latest-Linux-x86_64.sh
+chmod +x ./Miniconda3-4.7.12.1-Linux-x86_64.sh
 ```
 
 ## 2) Install pre-requisites and Oasys in Miniconda 
