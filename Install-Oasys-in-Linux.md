@@ -1,6 +1,6 @@
 ## 1) Be sure that you have git in your system: 
 
-* git: Test: enter the command git:
+Test: enter the command git:
 ```
 git
 usage: git [--version] [--help] [-C <path>] [-c name=value]
@@ -18,14 +18,16 @@ sudo yum update
 sudo yum install git 
 ```
 
-## 2) Download the installation scripts into a new directory where oasys is going to be installed (example /home/`<user>`/oasys-scripts):
+## 2) Download the installation scripts 
+
+Download the installation scripts into a new directory where oasys is going to be installed (example /home/`<user>`/oasys-scripts):
  
 ```
 cd ~
 git clone https://github.com/oasys-kit/oasys-installation-scripts oasys-scripts
 ```
 
-## 3) Prepare the installation process (requires administrator privileges):
+## 3) Prepare the installation process:
 
 ```
 cd ~/oasys-scripts/Linux
@@ -43,7 +45,7 @@ Answer the default answer to all the other questions.
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons.
 
-## 6) Start oasys:
+## 5) Start Oasys:
 
 To make Oasys easier to launch, and available as an application, the procedure created a Desktop application.
 
