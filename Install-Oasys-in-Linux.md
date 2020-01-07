@@ -6,13 +6,13 @@ git
 usage: git [--version] [--help] [-C <path>] [-c name=value]
 ...
 ```
-to install (linux Debian): 
+to install (linux Debian/Ubuntu 18.04): 
 ```
 sudo apt-get update
 sudo apt-get install git 
 ```
 
-to install (linux RedHat): 
+to install (linux RedHat7/CentOS7): 
 ```
 sudo yum update
 sudo yum install git 
