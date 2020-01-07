@@ -19,6 +19,8 @@ Install Oasys
 Run in the command terminal: 
 
 ```
+pip install pip --upgrade
+
 conda install -c conda-forge xraylib=3.3.0
 
 pip install oasys1
