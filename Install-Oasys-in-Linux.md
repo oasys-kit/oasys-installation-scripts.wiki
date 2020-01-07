@@ -35,8 +35,8 @@ cd ~/oasys-scripts/Linux
 sudo ./prepare_installation.sh
 ```
 
-Answer no to "Update apt/yum" and "Install Git" if you completed the step #1
-Answer the default answer to all the other questions. 
+Answer no to "Update apt/yum" and "Install Git" if you completed the step #1.
+Answer the default to all the other questions. 
 
 ## 4) Launch the installation script:
 ```
