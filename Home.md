@@ -10,7 +10,7 @@ There are several options:
 Mac Users
 =========
  
-- Install the binary bundle, containing everything you need without altering your system python. See: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installation-of-Oasys-in-a-Mac
+- Install the binary bundle, containing everything you need without altering your system python. See: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-MacOS
 
 Linux Users
 ===========
