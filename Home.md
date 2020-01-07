@@ -15,7 +15,7 @@ Mac Users
 Linux Users
 ===========
 
-- Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Installing-Oasys-in-Linux
+- Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Linux
 
 Windows users
 =============
