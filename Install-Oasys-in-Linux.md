@@ -20,7 +20,7 @@ sudo yum install git
 
 ## 2) Download the installation scripts 
 
-Download the installation scripts into a new directory where oasys is going to be installed (example /home/`<user>`/oasys-scripts):
+Download the installation scripts into a new directory (proposed one is /home/`<user>`/oasys-scripts):
  
 ```
 cd ~
