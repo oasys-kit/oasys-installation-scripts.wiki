@@ -39,7 +39,7 @@ In the OASYS menu, select Options->Add-ons, and install the Add-ons you need.
 
 ## 4) Get an icon
 
-You can create a shortcut in your desktop (Right click->New->Create shortcut), then edit parameters (Right click->Properties), enter the target: 
+You can create a shortcut in your desktop (Right click->New->Create shortcut), then open its Properties form (Right click->Properties) and edit the target field with: 
 ```
 C:\Users\<user name>\Miniconda3\Scripts\activate.bat & python -m oasys.canvas
 ```
