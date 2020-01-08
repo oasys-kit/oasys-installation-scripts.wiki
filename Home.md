@@ -5,8 +5,7 @@
 
 This wiki contains instructions to install Oasys in your system.
 
-Mac Users
-=========
+- ## Mac Users
  
 Follow the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-MacOS)
 
