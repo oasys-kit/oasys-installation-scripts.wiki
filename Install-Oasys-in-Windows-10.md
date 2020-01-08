@@ -10,7 +10,7 @@ When installation is completed, open command prompt terminal:
 - in your Windows menu, Start->Command-Prompt, or 
 - at window search, type "cmd".
 
-All the actions needed and the launch of Oasys will be done from this command terminal. Enter:
+Then, execute the following command:
 
 ```
 C:\Users\<user name>\Miniconda3\Scripts\activate.bat
