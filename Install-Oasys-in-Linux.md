@@ -38,11 +38,13 @@ If the procedure is correctly executed, Oasys should appear. Click the button "A
 
 ## 5) Start Oasys:
 
-To make Oasys easier to launch, and available as an application, the procedure asked you to create a Desktop application. In Ubuntu Oasys will appear in the list of applications as follow:
+To make Oasys easier to launch, and available as an application, the procedure asked you to create a Desktop application. 
+
+In Ubuntu, Oasys will appear in the list of applications as follow:
 
 [[images/ubuntu1.png]]
 
-In CentOS Oasys will appear in the "Other" Applications as follow:
+In CentOS, Oasys will appear in the "Other" Applications as follow:
 
 ![centos1](https://user-images.githubusercontent.com/6713598/71938059-d901df00-3173-11ea-8fbb-29cb8ad83ba5.png)
 
