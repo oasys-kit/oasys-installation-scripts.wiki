@@ -5,8 +5,6 @@ Welcome to the oasys-installation-scripts wiki!
 ===============================================
 This wiki is for instructions of how to install Oasys in your system.
 
-There are several options: 
-
 Mac Users
 =========
  
