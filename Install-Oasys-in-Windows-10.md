@@ -1,15 +1,11 @@
 ## 1) Install miniconda3 (64 bits)
 
-From the anaconda web site, download the file https://repo.continuum.io/miniconda/Miniconda3-4.7.12.1-Windows-x86_64.exe and install it (right click on the downloaded file and "Run as administrator"). Change the installation to directory ```C:\miniconda3``` (keep other options as recommended). If you are not administrator, you can install it in your User space, in a folder like: ```C:\Users\<user name>\miniconda3```.
+From the anaconda web site, download the file https://repo.continuum.io/miniconda/Miniconda3-4.7.12.1-Windows-x86_64.exe and install it. Change the installation to directory: ```C:\Users\<user name>\miniconda3```.
 
 Open command prompt terminal: in your Windows menu, Start->Command-Prompt, or at window search, type "cmd".
 
 All the actions needed and the launch of Oasys will be done from this command terminal. Enter:
 
-```
-C:\miniconda3\Scripts\activate.bat
-```
-or
 ```
 C:\Users\<user name>\miniconda3\Scripts\activate.bat
 ```
@@ -39,9 +35,9 @@ In the OASYS menu, select Options->Add-ons, and install the Add-ons you need.
 
 You can create a shortcut in your desktop (Right click->New->Create shortcut), then edit parameters (Right click->Properties), enter the target: 
 ```
-c:\miniconda3\Scripts\activate.bat & python -m oasys.canvas
+C:\Users\<user name>\miniconda3\Scripts\activate.bat & python -m oasys.canvas
 ```
-You can also "Change icon" to the Oasys icon by downloading: https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Windows/oasys.ico (and click the button Download) or use what picture you like for the icon.
+You can also "Change icon" to the Oasys icon by downloading [this icon](https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Windows/oasys.ico) (and click the button Download) or use what picture you like for the icon.
 
 Notes
 =====
