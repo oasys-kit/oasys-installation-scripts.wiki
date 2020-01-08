@@ -27,7 +27,7 @@ cd ~
 git clone https://github.com/oasys-kit/oasys-installation-scripts oasys-scripts
 ```
 
-## 4) Launch the installation script:
+## 3) Launch the installation script:
 ```
 cd ~/oasys-scripts/Linux
 
@@ -36,7 +36,7 @@ cd ~/oasys-scripts/Linux
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons.
 
-## 5) Start Oasys:
+## 4) Start Oasys:
 
 To make Oasys easier to launch, and available as an application, the procedure asked you to create a Desktop application. 
 
