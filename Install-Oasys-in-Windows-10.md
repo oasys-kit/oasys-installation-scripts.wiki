@@ -56,6 +56,4 @@ High DPI displays may cause some problem to run Oasys. The solution is to overri
 4. Click Ok and then Ok or Apply.
 
 [[images/windows_high_dpi.png]]
-
-These instructions also work well for Windows 7 
   
