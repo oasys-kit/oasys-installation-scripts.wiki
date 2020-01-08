@@ -1,7 +1,3 @@
-
-
-Oasys is now available under Windows 10. Please find here the instructions to install it using the miniconda environment. 
-
 ## 1) Install miniconda3 (64 bits)
 
 From the anaconda web site, download the file https://repo.continuum.io/miniconda/Miniconda3-4.7.12.1-Windows-x86_64.exe and install it (right click on the downloaded file and "Run as administrator"). Change the installation to directory C:\miniconda3 (keep other options as recommended). If you are not administrator, you can install it in your User space, in a folder like: C:\Users\<user name>\miniconda3.
