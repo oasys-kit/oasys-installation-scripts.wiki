@@ -16,15 +16,15 @@ Then, execute the following command:
 C:\Users\<user name>\Miniconda3\Scripts\activate.bat
 ```
 
+The command will activate the Miniconda3 environment in the command prompt, to properly execute any further action.
+
 ## 2) Install Oasys
 
-Run in the command terminal: 
+Run in the "activated" command terminal: 
 
 ```
 pip install pip --upgrade
-
 conda install -c conda-forge xraylib=3.3.0
-
 pip install oasys1
 ```
 
