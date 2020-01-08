@@ -1,4 +1,4 @@
-![oasys-splash-screen_2](https://user-images.githubusercontent.com/6713598/72021653-26de1c00-3234-11ea-8802-332b34d6c860.png)
+                   ![oasys-splash-screen_2](https://user-images.githubusercontent.com/6713598/72021653-26de1c00-3234-11ea-8802-332b34d6c860.png)
 
 ## Install Oasys in your System 
 
