@@ -27,18 +27,10 @@ cd ~
 git clone https://github.com/oasys-kit/oasys-installation-scripts oasys-scripts
 ```
 
-## 3) Prepare the installation process:
-
+## 4) Launch the installation script:
 ```
 cd ~/oasys-scripts/Linux
 
-sudo ./prepare_installation.sh
-```
-
-Answer no to "Update apt/yum" and "Install Git" if you completed the step **#1**. Answer the default to all the other questions. 
-
-## 4) Launch the installation script:
-```
 ./install_oasys.sh
 ```
 
@@ -46,12 +38,16 @@ If the procedure is correctly executed, Oasys should appear. Click the button "A
 
 ## 5) Start Oasys:
 
-To make Oasys easier to launch, and available as an application, the procedure created a Desktop application.
-
-In Ubuntu Oasys will appear in the list of applications as follow:
+To make Oasys easier to launch, and available as an application, the procedure asked you to create a Desktop application. In Ubuntu Oasys will appear in the list of applications as follow:
 
 [[images/ubuntu1.png]]
 
 In CentOS Oasys will appear in the "Other" Applications as follow:
 
 ![centos1](https://user-images.githubusercontent.com/6713598/71938059-d901df00-3173-11ea-8fbb-29cb8ad83ba5.png)
+
+If you didn't create it, you can run the command:
+
+```
+~/oasys-scripts/Linux/start_oasys.sh
+```
