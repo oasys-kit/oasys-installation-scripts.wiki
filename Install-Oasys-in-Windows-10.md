@@ -28,12 +28,12 @@ pip install oasys1
 
 After that, you should be able to start Oasys (without add-ons) from the command line: 
 ```
-python -m oasys.canvas -l4 --force-discovery
+python -m oasys.canvas
 ```
 
 Install Add-Ons
 ===============
-In the OASYS menu, select Options->Add-ons. Do not install X-ray Server (not yet working).
+In the OASYS menu, select Options->Add-ons, and install the Add-ons you need.
 
 Get an icon
 ===========
@@ -47,7 +47,7 @@ You can also "Change icon" to the Oasys icon by downloading: https://github.com/
 Notes
 =====
 
-- High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
+High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
 
 
 1. Right-click ```c:\miniconda3\python.exe``` and select "Properties"
@@ -57,5 +57,5 @@ Notes
 
 [[images/windows_high_dpi.png]]
 
-- These instructions also work well for Windows 7 
+These instructions also work well for Windows 7 
   
