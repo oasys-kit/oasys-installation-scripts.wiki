@@ -5,16 +5,8 @@
 
 This wiki contains instructions to install Oasys in your system.
 
-- ## Mac Users
- 
-Follow the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-MacOS)
+- **Mac Users:** Follow the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-MacOS)
 
-Linux Users
-===========
+- **Linux Users:** Follow the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Linux)
 
-Follow the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Linux)
-
-Windows users
-=============
-
-Follow the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Windows-10)
+- **Windows Users:** Follow the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Windows-10)
