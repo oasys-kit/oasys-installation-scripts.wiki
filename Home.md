@@ -1,7 +1,4 @@
-
-
-
-### Welcome to the oasys-installation-scripts wiki!
+# Oasys Installation 
 
 This wiki contains instructions to install Oasys in your system:
 
