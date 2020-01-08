@@ -3,7 +3,7 @@
 
 ### Welcome to the oasys-installation-scripts wiki!
 
-This wiki is for instructions of how to install Oasys in your system.
+This wiki contains instructions to install Oasys in your system.
 
 Mac Users
 =========
