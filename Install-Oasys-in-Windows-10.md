@@ -2,7 +2,7 @@
 
 From the anaconda web site, download the [Miniconda3 installer](https://repo.continuum.io/miniconda/Miniconda3-4.7.12.1-Windows-x86_64.exe) and execute it.
 
-**NB: During the installation process, change the installation to directory:** 
+**During the installation process, change the installation to directory:** 
 
 **```C:\Users\<user name>\Miniconda3```**
 
