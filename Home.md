@@ -1,4 +1,4 @@
-# Oasys Installation 
+# Install Oasys in your System 
 
 This wiki contains instructions to install Oasys in your system:
 
