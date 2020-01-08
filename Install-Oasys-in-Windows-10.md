@@ -1,13 +1,14 @@
 ## 1) Install miniconda3 (64 bits)
 
-From the anaconda web site, download the [Miniconda3 file](https://repo.continuum.io/miniconda/Miniconda3-4.7.12.1-Windows-x86_64.exe) and install it. Change the installation to directory: ```C:\Users\<user name>\miniconda3```.
+From the anaconda web site, download the [Miniconda3 file](https://repo.continuum.io/miniconda/Miniconda3-4.7.12.1-Windows-x86_64.exe) and execute it. 
+**NB: During the installation process, change the installation to directory: ```C:\Users\<user name>\Miniconda3```.**
 
 Open command prompt terminal: in your Windows menu, Start->Command-Prompt, or at window search, type "cmd".
 
 All the actions needed and the launch of Oasys will be done from this command terminal. Enter:
 
 ```
-C:\Users\<user name>\miniconda3\Scripts\activate.bat
+C:\Users\<user name>\Miniconda3\Scripts\activate.bat
 ```
 
 ## 2) Install Oasys
@@ -35,7 +36,7 @@ In the OASYS menu, select Options->Add-ons, and install the Add-ons you need.
 
 You can create a shortcut in your desktop (Right click->New->Create shortcut), then edit parameters (Right click->Properties), enter the target: 
 ```
-C:\Users\<user name>\miniconda3\Scripts\activate.bat & python -m oasys.canvas
+C:\Users\<user name>\Miniconda3\Scripts\activate.bat & python -m oasys.canvas
 ```
 You can also "Change icon" to the Oasys icon by downloading [this icon](https://github.com/oasys-kit/oasys-installation-scripts/blob/master/Windows/oasys.ico) (and click the button Download) or use what picture you like for the icon.
 
@@ -45,7 +46,7 @@ Notes
 High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
 
 
-1. Right-click ```c:\miniconda3\python.exe``` and select "Properties"
+1. Right-click ```C:\Users\<user name>\Miniconda3\python.exe``` and select "Properties"
 2. In the Compatibility tab, Click "Change high DPI settings"
 3. Check "Override high DPI scaling behavior" and select "System (Enhanced)"
 4. Click Ok and then Ok or Apply.
