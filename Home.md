@@ -10,14 +10,14 @@ There are several options:
 Mac Users
 =========
  
-- Install the binary bundle, containing everything you need without altering your system python. See: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-MacOS
+- Install the binary bundle, containing everything you need without altering your system python See [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-MacOS)
 
 Linux Users
 ===========
 
-- Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Linux
+- Follow the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Linux)
 
 Windows users
 =============
 
-- Install Oasys via script (recommended). Follow the instructions here: https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Windows-10
+- Follow the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Windows-10)
