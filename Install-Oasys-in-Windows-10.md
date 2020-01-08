@@ -1,6 +1,6 @@
 ## 1) Install miniconda3 (64 bits)
 
-From the anaconda web site, download the file https://repo.continuum.io/miniconda/Miniconda3-4.7.12.1-Windows-x86_64.exe and install it. Change the installation to directory: ```C:\Users\<user name>\miniconda3```.
+From the anaconda web site, download the [Miniconda3 file](https://repo.continuum.io/miniconda/Miniconda3-4.7.12.1-Windows-x86_64.exe) and install it. Change the installation to directory: ```C:\Users\<user name>\miniconda3```.
 
 Open command prompt terminal: in your Windows menu, Start->Command-Prompt, or at window search, type "cmd".
 
