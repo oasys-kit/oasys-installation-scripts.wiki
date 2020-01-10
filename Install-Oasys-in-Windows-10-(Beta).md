@@ -32,7 +32,7 @@ Alternatively, you can keep using the command prompt and type:
 ```
 cd oasys-scripts\Windows
 
-install_oasys.bat
+install_oasys
 ```
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons. 
