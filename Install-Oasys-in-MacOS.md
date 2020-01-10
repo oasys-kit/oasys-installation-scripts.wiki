@@ -11,7 +11,7 @@ For MacOS >= 10.14 the binary version is available at: [Oasys1.2.dmg](https://an
 
 **After installing and running the application for the first time, a popup with the message: "Oasys1.2 is damaged and can't be opened. You should move it to the trash." could appear.**
 
-To fix the problem, <!--you have different solutions (see [here ](http://www.youtube.com/watch?v=6FF1c_7lnGo) and [here](http://www.youtube.com/watch?v=lIsYMgagJz4)), but -->the simplest solution is to open a terminal (/Applications/Utilities/Terminal.app) and type the following command:
+To fix the problem, <!--you have different solutions (see [here ](http://www.youtube.com/watch?v=6FF1c_7lnGo) and [here](http://www.youtube.com/watch?v=lIsYMgagJz4)), but -->the simplest solution is to open a terminal (`/Applications/Utilities/Terminal.app`) and type the following command:
 
 ```
 xattr -cr /Applications/Oasys1.2.app/
