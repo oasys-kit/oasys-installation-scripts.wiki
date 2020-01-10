@@ -6,9 +6,7 @@ You can obtain the installation scripts by going to the [code page](https://gith
 
 We suggest to decompress the file in the Desktop, to have easy access of it.
 
-Alternatively, you can use git:
-
-Test: open a command prompt terminal: 
+Alternatively, you can use [git](https://git-scm.com). You can test if you have this program installed by opening a command prompt terminal: 
 - in your Windows menu, Start->Command-Prompt, or 
 - at window search, type "cmd".
 
