@@ -6,25 +6,6 @@ You can obtain the installation scripts by going to the [code page](https://gith
 
 We suggest to decompress the file in the Desktop, to have easy access of it.
 
-Alternatively, you can use [git](https://git-scm.com). You can test if you have this program installed by opening a command prompt terminal: 
-- in your Windows menu, Start->Command-Prompt, or 
-- at window search, type "cmd".
-
-and enter the command git:
-```
-git
-usage: git [--version] [--help] [-C <path>] [-c name=value]
-...
-```
-if you don't have git in your system, you can use the following [link](https://git-scm.com/download/win) to download it and install it. 
-
-Then, open a **new** command prompt and download the installation scripts into a new directory:
-
-```
-cd Desktop
-git clone https://github.com/oasys-kit/oasys-installation-scripts
-```
-
 ## 2) Launch the installation script:
 
 By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `install_oasys.bat`.
