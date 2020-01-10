@@ -2,9 +2,11 @@
 
 You can obtain the installation scripts by going to the [code page](https://github.com/oasys-kit/oasys-installation-scripts) of this repository and downloading the content as a zip file:
 
-[[images/download]]
+[[images/download.png]]
 
-## 1) Be sure that you have git in your system: 
+We suggest to decompress the file in the Desktop, to have easy access of it.
+
+Alternatively, you can use git:
 
 Test: open a command prompt terminal: 
 - in your Windows menu, Start->Command-Prompt, or 
@@ -16,34 +18,32 @@ git
 usage: git [--version] [--help] [-C <path>] [-c name=value]
 ...
 ```
-to install it, use the following [link](https://git-scm.com/download/win).
+if you don't have git in your system, you can use the following [link](https://git-scm.com/download/win) to download it and install it. 
 
-## 2) Download the installation scripts 
-
-Open a **new** command prompt and download the installation scripts into a new directory (proposed one is `Desktop\oasys-scripts`):
+Then, open a **new** command prompt and download the installation scripts into a new directory:
 
 ```
 cd Desktop
-git clone https://github.com/oasys-kit/oasys-installation-scripts oasys-scripts
+git clone https://github.com/oasys-kit/oasys-installation-scripts
 ```
 
-## 3) Launch the installation script:
+## 2) Launch the installation script:
 
-By using File Explorer, go to the folder `Desktop\oasys-scripts\Windows`, and double-click the executable `install_oasys.bat`.
+By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `install_oasys.bat`.
 
 [[images/oasys_launch.png]]
 
-Alternatively, you can keep using the command prompt and type:
+Alternatively, you can open a command prompt and type:
 
 ```
-cd oasys-scripts\Windows
+cd Desktop\oasys-installation-scripts\Windows
 
 install_oasys
 ```
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons. 
 
-## 4) Start Oasys:
+## 3) Start Oasys:
 
 Double-click the link to the application that has been created on your desktop. 
 
