@@ -1,6 +1,10 @@
 ## 1) Be sure that you have git in your system: 
 
-Test: open a command prompt and enter the command git:
+Test: open a command prompt terminal: 
+- in your Windows menu, Start->Command-Prompt, or 
+- at window search, type "cmd".
+
+and enter the command git:
 ```
 git
 usage: git [--version] [--help] [-C <path>] [-c name=value]
@@ -10,7 +14,7 @@ to install it, use the following [link](https://git-scm.com/download/win).
 
 ## 2) Download the installation scripts 
 
-Open a new command prompt and download the installation scripts into a new directory (proposed one is `Desktop\oasys-scripts`):
+Open a _**new**_ command prompt and download the installation scripts into a new directory (proposed one is `Desktop\oasys-scripts`):
 
 ```
 cd Desktop
