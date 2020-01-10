@@ -14,7 +14,7 @@ to install it, use the following [link](https://git-scm.com/download/win).
 
 ## 2) Download the installation scripts 
 
-Open a _**new**_ command prompt and download the installation scripts into a new directory (proposed one is `Desktop\oasys-scripts`):
+Open a **new** command prompt and download the installation scripts into a new directory (proposed one is `Desktop\oasys-scripts`):
 
 ```
 cd Desktop
