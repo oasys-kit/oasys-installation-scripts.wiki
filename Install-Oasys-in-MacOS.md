@@ -5,7 +5,7 @@
 
 ## 1) Install the Oasys App in your system 
 
-For MacOS >= 10.14 the binary version is available at: [Oasys1.2.dmg](https://anl.box.com/v/oasys12macdownload)
+For MacOS >= 10.14 the binary version is available [here](https://anl.box.com/v/oasys12macdownload)
 
 ## 2) Fix the App attributes
 
