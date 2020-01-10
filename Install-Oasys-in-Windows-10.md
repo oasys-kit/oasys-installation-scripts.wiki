@@ -1,3 +1,9 @@
+## 1) Download the installation scripts 
+
+You can obtain the installation scripts by going to the [code page](https://github.com/oasys-kit/oasys-installation-scripts) of this repository and downloading the content as a zip file:
+
+[[images/download]]
+
 ## 1) Be sure that you have git in your system: 
 
 Test: open a command prompt terminal: 
