@@ -1,3 +1,43 @@
+## 1) Be sure that you have git in your system: 
+
+Test: open a command prompt and enter the command git:
+```
+git
+usage: git [--version] [--help] [-C <path>] [-c name=value]
+...
+```
+to install it, click [here](https://git-scm.com/download/win)
+
+## 2) Download the installation scripts 
+
+Open a new command prompt and download the installation scripts into a new directory (proposed one is `Desktop`/oasys-scripts):
+
+```
+cd Desktop
+git clone https:\\github.com\oasys-kit\oasys-installation-scripts oasys-scripts
+```
+
+## 3) Launch the installation script:
+
+By using File Explorer, go to the folder Desktop\oasys-scripts\Windows, and double-click the executable "install_oasys.bat".
+
+Alternatively, you can keep using the command prompt and type:
+
+```
+cd oasys-scripts\Windows
+
+install_oasys.bat
+```
+
+If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons. 
+
+## 4) Start Oasys:
+
+Double-click the link to the application that has been created on your desktop. Alternatively, you can open a Miniconda prompt and type the command:
+
+```
+python -m oasys.canvas
+```
 
 Notes
 =====
