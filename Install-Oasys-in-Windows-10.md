@@ -18,7 +18,7 @@ Open a **new** command prompt and download the installation scripts into a new d
 
 ```
 cd Desktop
-git clone https:\\github.com\oasys-kit\oasys-installation-scripts oasys-scripts
+git clone https://github.com/oasys-kit/oasys-installation-scripts oasys-scripts
 ```
 
 ## 3) Launch the installation script:
