@@ -46,7 +46,7 @@ In Ubuntu, Oasys will appear in the list of applications as follow:
 
 In CentOS, Oasys will appear in the "Other" Applications as follow:
 
-![centos1](https://user-images.githubusercontent.com/6713598/71938059-d901df00-3173-11ea-8fbb-29cb8ad83ba5.png)
+[[images/centos1.png]]
 
 If you didn't create it, you can run the command:
 

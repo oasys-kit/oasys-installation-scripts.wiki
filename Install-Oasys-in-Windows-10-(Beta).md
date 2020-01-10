@@ -25,19 +25,29 @@ git clone https:\\github.com\oasys-kit\oasys-installation-scripts oasys-scripts
 
 By using File Explorer, go to the folder `Desktop\oasys-scripts\Windows`, and double-click the executable `install_oasys.bat`.
 
+[[images/oasys_launch.png]]
+
 Alternatively, you can keep using the command prompt and type:
 
 ```
 cd oasys-scripts\Windows
 
-install_oasys.bat
+install_oasys
 ```
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons. 
 
 ## 4) Start Oasys:
 
-Double-click the link to the application that has been created on your desktop. Alternatively, you can open a Miniconda prompt and type the command:
+Double-click the link to the application that has been created on your desktop. 
+
+[[images/oasys_icon.png]]
+
+Alternatively, you can open a Miniconda prompt:
+
+[[images/miniconda.png]]
+
+and type the command:
 
 ```
 python -m oasys.canvas
