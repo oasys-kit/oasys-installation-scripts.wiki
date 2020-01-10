@@ -6,7 +6,7 @@ git
 usage: git [--version] [--help] [-C <path>] [-c name=value]
 ...
 ```
-to install it, click [here](https://git-scm.com/download/win)
+to install it, use the following [link](https://git-scm.com/download/win).
 
 ## 2) Download the installation scripts 
 
