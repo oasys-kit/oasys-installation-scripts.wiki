@@ -10,7 +10,7 @@ to install it, use the following [link](https://git-scm.com/download/win).
 
 ## 2) Download the installation scripts 
 
-Open a new command prompt and download the installation scripts into a new directory (proposed one is `Desktop`/oasys-scripts):
+Open a new command prompt and download the installation scripts into a new directory (proposed one is `Desktop\oasys-scripts`):
 
 ```
 cd Desktop
@@ -19,7 +19,7 @@ git clone https:\\github.com\oasys-kit\oasys-installation-scripts oasys-scripts
 
 ## 3) Launch the installation script:
 
-By using File Explorer, go to the folder Desktop\oasys-scripts\Windows, and double-click the executable "install_oasys.bat".
+By using File Explorer, go to the folder `Desktop\oasys-scripts\Windows`, and double-click the executable `install_oasys.bat`.
 
 Alternatively, you can keep using the command prompt and type:
 
