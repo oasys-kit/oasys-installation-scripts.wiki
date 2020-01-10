@@ -48,8 +48,6 @@ In CentOS, Oasys will appear in the "Other" Applications as follow:
 
 [[images/centos1.png]]
 
-<!--![centos1](https://user-images.githubusercontent.com/6713598/71938059-d901df00-3173-11ea-8fbb-29cb8ad83ba5.png)-->
-
 If you didn't create it, you can run the command:
 
 ```
