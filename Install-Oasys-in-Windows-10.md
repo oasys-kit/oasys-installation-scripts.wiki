@@ -22,6 +22,8 @@ install_oasys
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons. 
 
+[[images/welcome2.png]]
+
 ## 3) Start Oasys:
 
 Double-click the link to the application that has been created on your desktop. 
