@@ -36,6 +36,8 @@ cd ~/oasys-scripts/Linux
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons.
 
+[[images/welcome.png]]
+
 ## 4) Start Oasys:
 
 To make Oasys easier to launch, and available as an application, the procedure asked you to create a Desktop application. 
