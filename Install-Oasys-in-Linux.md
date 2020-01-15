@@ -53,5 +53,5 @@ In CentOS, Oasys will appear in the "Other" Applications as follow:
 If you didn't create it, you can run the command:
 
 ```
-~/oasys-scripts/Linux/start_oasys.sh
+~/oasys-scripts/Linux/aux_bin/start_oasys.sh
 ```
