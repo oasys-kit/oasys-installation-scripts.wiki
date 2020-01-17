@@ -55,3 +55,9 @@ If you didn't create it, you can run the command:
 ```
 ~/oasys-scripts/Linux/aux_bin/start_oasys.sh
 ```
+
+or
+
+```
+~/miniconda3/bin/python -m oasys.canvas
+```
