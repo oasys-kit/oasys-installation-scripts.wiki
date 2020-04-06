@@ -1,24 +1,4 @@
-## 1) Be sure that you have git in your system: 
-
-Test: enter the command git:
-```
-git
-usage: git [--version] [--help] [-C <path>] [-c name=value]
-...
-```
-to install (linux Debian/Ubuntu 18.04): 
-```
-sudo apt-get update
-sudo apt-get install git 
-```
-
-to install (linux RedHat7/CentOS7): 
-```
-sudo yum update
-sudo yum install git 
-```
-
-## 2) Download the installation scripts 
+## 1) Download the installation scripts 
 
 Download the installation scripts into a new directory (proposed one is /home/`<user>`/oasys-scripts):
  
@@ -27,7 +7,7 @@ cd ~
 git clone https://github.com/oasys-kit/oasys-installation-scripts oasys-scripts
 ```
 
-## 3) Launch the installation script:
+## 2) Launch the installation script:
 ```
 cd ~/oasys-scripts/Linux
 
@@ -38,7 +18,7 @@ If the procedure is correctly executed, Oasys should appear. Click the button "A
 
 [[images/welcome1.png]]
 
-## 4) Start Oasys:
+## 3) Start Oasys:
 
 To make Oasys easier to launch, and available as an application, the procedure asked you to create a Desktop application. 
 
