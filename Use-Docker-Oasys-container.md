@@ -1,2 +1,5 @@
-## 1) Install Docker Desktop in your computer
+## 1) Sign In or Sign Up to [Docker Hub](https://hub.docker.com)
+
+
+## 2) Install [Docker Desktop](https://www.docker.com/products/docker-desktop) in your computer
 
