@@ -26,7 +26,7 @@ The result should be similar to: ```Docker version 19.03.13, build 4484c46d9d```
 
 8. the docker Linux virtual instance should appear and the icon OASYS is on the Desktop. Double click it and run the application.
 
-[[images\docker.png]]
+[[images/docker.png]]
 
 ## 3) stop the Oasys container
 
