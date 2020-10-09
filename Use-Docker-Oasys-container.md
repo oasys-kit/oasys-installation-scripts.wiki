@@ -18,7 +18,7 @@ The result should be similar to: ```Docker version 19.03.13, build 4484c46d9d```
 
 4. run command ```docker login``` to link to docker hub using the user and password you set up for docker hub
 
-5. run this command: ```docker run -itd --rm -p 5901:5901 -v /dev/shm:/dev/shm -v $HOME/workspaces:/workspaces lucarebuffi/oasys1.2```
+5. run command: ```docker run -itd --rm -p 5901:5901 -v /dev/shm:/dev/shm -v $HOME/workspaces:/workspaces lucarebuffi/oasys1.2```
 
 6. verify the container is on by typing: ```docker ps```
 
@@ -27,3 +27,10 @@ The result should be similar to: ```Docker version 19.03.13, build 4484c46d9d```
 8. the docker Linux virtual instance should appear and the icon OASYS is on the Desktop. Double click it and run the application.
 
 ## 3) stop the Oasys container
+
+**ALWAYS** exit the VNC Viewer or Remote Desktop Client before stopping and starting the container. 
+If not, the port 5901 remains open and the container will not connect to that port.
+
+1. run command: ```docker ps```, then copy the CONTAINER ID
+
+2. run command: ```docker stop <CONTAINER ID>```
