@@ -7,6 +7,8 @@
 
 For MacOS 10.14 and 10.15 the binary version is available [here](https://anl.box.com/v/oasys12macdownload)
 
+**WARNING: OASYS does not work in MacOS 11 (Big Sur), yet.**
+
 ## 2) Fix the App attributes
 
 **After installing and running the application for the first time, a popup with the message: "Oasys1.2 is damaged and can't be opened. You should move it to the trash." could appear.**
