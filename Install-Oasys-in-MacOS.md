@@ -7,8 +7,7 @@
 
 For MacOS 10.14 and 10.15 the binary version is available [here](https://anl.box.com/s/dkeo08rgexoi7s4ezj5rg34gnqpcrnup)
 
-For MacOS 11 (Big Sur) the binary version is available [here](https://anl.box.com/s/chv6uxvnnamtk9f4rajax6ggjqe6qgzb) (not completely tested
-:please report issues **[here](https://github.com/oasys-kit/oasys-installation-scripts/issues)**)
+For MacOS 11 (Big Sur) the binary version is available [here](https://anl.box.com/s/chv6uxvnnamtk9f4rajax6ggjqe6qgzb) (**not completely tested: please report issues [here](https://github.com/oasys-kit/oasys-installation-scripts/issues)**)
 
 ## 2) Fix the App attributes
 
