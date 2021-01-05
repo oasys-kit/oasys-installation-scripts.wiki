@@ -6,8 +6,8 @@
 ## 1) Install the Oasys App in your system 
 
 For MacOS 10.14 and 10.15 the binary version is available [here](https://anl.box.com/s/dkeo08rgexoi7s4ezj5rg34gnqpcrnup)
-
-**WARNING: OASYS does not work in MacOS 11 (Big Sur), yet.**
+**For MacOS 11 (Big Sur) a beta binary version is available [here](https://anl.box.com/s/chv6uxvnnamtk9f4rajax6ggjqe6qgzb)**
+(please report issues [here](https://github.com/oasys-kit/oasys-installation-scripts/issues))
 
 ## 2) Fix the App attributes
 
