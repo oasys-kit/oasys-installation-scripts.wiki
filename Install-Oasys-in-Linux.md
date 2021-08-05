@@ -24,6 +24,12 @@ If you want to try the beta version Oasys1.3, type:
 ./install_oasys1.3.sh
 ```
 
+If the installation of the ShadowOui add-on fails, it could be necessary to install gfortran:
+
+```
+sudo atp install gfortran
+```
+
 ## 3) Start Oasys:
 
 To make Oasys easier to launch, and available as an application, the procedure asked you to create a Desktop application. 
