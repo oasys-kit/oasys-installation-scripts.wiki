@@ -11,7 +11,7 @@ git clone https://github.com/oasys-kit/oasys-installation-scripts oasys-scripts
 ```
 cd ~/oasys-scripts/Linux
 
-./install_oasys.sh
+./install_oasys1.2.sh
 ```
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons.
