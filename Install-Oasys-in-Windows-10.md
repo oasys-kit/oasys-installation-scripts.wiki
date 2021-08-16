@@ -8,7 +8,7 @@ We suggest to decompress the file in the Desktop, to have easy access of it.
 
 ## 2) Launch the installation script:
 
-By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `install_oasys.bat`.
+By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `install_oasys1.2.bat`.
 
 [[images/oasys_launch.png]]
 
@@ -17,7 +17,7 @@ Alternatively, you can open a command prompt and type:
 ```
 cd Desktop\oasys-installation-scripts\Windows
 
-install_oasys
+install_oasys1.2
 ```
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons. 
