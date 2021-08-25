@@ -54,7 +54,7 @@ or
 ~/miniconda3/bin/python -m oasys.canvas
 ```
 
-##3) Known Issues
+## 3) Known Issues
 
 After launching OASYS some users received this error message:
 
@@ -66,7 +66,7 @@ Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, 
 
 Aborted
 ```
-To fix it you need to run the following command:
+To fix it, you need to run the following command:
 ```
 sudo apt-get install libxcb-xinerama0
 ```
