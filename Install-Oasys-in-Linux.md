@@ -56,7 +56,7 @@ or
 
 ## 3) Known Issues
 
-After launching OASYS some users received this error message:
+After launching OASYS, some users received this error message:
 
 ```
 qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
