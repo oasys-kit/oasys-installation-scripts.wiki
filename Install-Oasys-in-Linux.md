@@ -70,3 +70,4 @@ To fix it, you need to run the following command:
 ```
 sudo apt-get install libxcb-xinerama0
 ```
+(courtesy of Dr. Sergio Lordano, LNLS)
