@@ -18,12 +18,6 @@ If the procedure is correctly executed, Oasys should appear. Click the button "A
 
 [[images/welcome1.png]]
 
-If you want to try the beta version Oasys1.3 (note: it will remove the official 1.2 version!), type:
-
-```
-./install_oasys1.3.sh
-```
-
 If the installation of the ShadowOui add-on fails, it could be necessary to install gfortran:
 
 ```
