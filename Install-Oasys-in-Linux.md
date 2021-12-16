@@ -20,8 +20,13 @@ If the procedure is correctly executed, Oasys should appear. Click the button "A
 
 If the installation of the ShadowOui add-on fails, it could be necessary to install gfortran:
 
+Debian:
 ```
 sudo atp install gfortran
+```
+Red Hat:
+```
+sudo yum install gcc-gfortran
 ```
 
 ## 3) Start Oasys:
@@ -61,9 +66,10 @@ Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, 
 Aborted
 ```
 To fix it, you need to run the following command:
+
 Debian:
 ```
-sudo apt-get install libxcb-xinerama0
+sudo apt-get install libxcb-xinerama0 (Ubuntu)
 ```
 Red Hat:
 ```
