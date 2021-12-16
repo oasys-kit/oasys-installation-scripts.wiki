@@ -8,11 +8,23 @@ git clone https://github.com/oasys-kit/oasys-installation-scripts oasys-scripts
 ```
 
 ## 2) Launch the installation script:
+
 ```
 cd ~/oasys-scripts/Linux
+```
 
+then, for Red Hat 8 (CentOS 8):
+
+```
+./install_oasys1.2_rhel8.sh
+```
+
+all the others:
+
+```
 ./install_oasys1.2.sh
 ```
+
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons.
 
