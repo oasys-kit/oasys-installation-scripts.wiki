@@ -61,7 +61,13 @@ Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, 
 Aborted
 ```
 To fix it, you need to run the following command:
+Debian:
 ```
 sudo apt-get install libxcb-xinerama0
 ```
+Red Hat:
+```
+sudo yum install xcb-util-image.x86_64 xcb-util-keysyms.x86_64 xcb-util-renderutil.x86_64 xcb-util-wm.x86_64
+```
+
 (courtesy of Dr. Sergio Lordano, LNLS)
