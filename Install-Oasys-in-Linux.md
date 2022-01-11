@@ -34,7 +34,7 @@ If the installation of the ShadowOui add-on fails, it could be necessary to inst
 
 Debian:
 ```
-sudo atp install gfortran
+sudo apt install gfortran
 ```
 Red Hat:
 ```
