@@ -52,10 +52,6 @@ To fix the problem, it is necessary to manually reinstall the library:
 3. do it again to make sure it is actually uninstalled (some users have a residual old version not properly uninstalled)
 4. type: python -m pip install oasys-srwpy --upgrade
 
-Then you should be fine.
-
-
-
 
 
 High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
