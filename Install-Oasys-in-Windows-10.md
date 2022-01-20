@@ -43,6 +43,21 @@ python -m oasys.canvas
 Notes
 =====
 
+Recently, for not yet determined causes, the oasys-srwpy library is not found after the installation and OASYS won't start or some Add-ons are empty.
+
+To fix the problem, it is necessary to manually reinstall the library:
+
+1. open a miniconda3 prompt (Start Menu->Anaconda3 (64 bit)->Anaconda Prompt (Miniconda3)
+2. type: python -m pip uninstall oasys-srwpy (then answer y)
+3. do it again to make sure it is actually uninstalled (some users have a residual old version not properly uninstalled)
+4. type: python -m pip install oasys-srwpy --upgrade
+
+Then you should be fine.
+
+
+
+
+
 High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
 
 
