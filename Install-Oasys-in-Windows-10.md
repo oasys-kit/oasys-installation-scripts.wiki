@@ -40,8 +40,8 @@ and type the command:
 python -m oasys.canvas
 ```
 
-Notes
-=====
+Known Issues
+============
 
 Recently, for not yet determined causes, the oasys-srwpy library is not found after the installation and OASYS won't start or some Add-ons are empty.
 
@@ -52,7 +52,7 @@ To fix the problem, it is necessary to manually reinstall the library:
 3. do it again to make sure it is actually uninstalled (some users have a residual old version not properly uninstalled)
 4. type: python -m pip install oasys-srwpy --upgrade
 
-
+***
 
 High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
 
