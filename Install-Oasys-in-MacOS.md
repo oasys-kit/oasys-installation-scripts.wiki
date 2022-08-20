@@ -1,13 +1,7 @@
-<!--- You have binary packages for MacOSX >= 10.12 at: 
-
-<!--* ESRF Server: http://ftp.esrf.eu/pub/scisoft/Oasys/Oasys1.1.dmg
-* ANL-APS Server: https://anl.box.com/v/oasys12macdownload  -->
-
 ## 1) Install the Oasys App in your system 
 
-For MacOS 10.14 (Mojave) and 10.15 (Catalina) the binary version is available [here](https://anl.box.com/s/dkeo08rgexoi7s4ezj5rg34gnqpcrnup)
-
-For MacOS 11 (Big Sur) and 12 (Monterey) the binary version is available [here](https://anl.box.com/s/chv6uxvnnamtk9f4rajax6ggjqe6qgzb) 
+[Oasys1.3](https://anl.box.com/s/4lxukoyz4bs155d1d9t2ug7g8bsdycou) (MacOS >= 11.0), running on python 3.8.10 (suggested)
+[Oasys1.2](https://anl.box.com/s/koy86usxfwaavl3lg4sy7ch0estukjoh) (MacOS >= 10.14), running on python 3.7.3
 
 ## 2) Fix the App attributes
 
@@ -20,7 +14,7 @@ To fix the problem, <!--you have different solutions (see [here ](http://www.you
 and type the following command:
 
 ```
-xattr -cr /Applications/Oasys1.2.app/
+xattr -cr /Applications/Oasys1.3.app/
 ```
 
 Then, you should be able to run the application normally.
