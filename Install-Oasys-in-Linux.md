@@ -13,16 +13,16 @@ git clone https://github.com/oasys-kit/oasys-installation-scripts oasys-scripts
 cd ~/oasys-scripts/Linux
 ```
 
-then, for Red Hat 8 (CentOS 8):
+<!--then, for Red Hat 8 (CentOS 8):
 
 ```
 ./install_oasys1.2_rhel8.sh
 ```
 
-all the others:
+all the others:-->
 
 ```
-./install_oasys1.2.sh
+./install_oasys1.3.sh
 ```
 
 
