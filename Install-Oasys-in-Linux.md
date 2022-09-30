@@ -28,7 +28,7 @@ all the others:-->
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons.
 
-[[images/welcome1.png]]
+[[images/welcome3.png]]
 
 If the installation of the ShadowOui add-on fails, it could be necessary to install gfortran:
 
