@@ -8,7 +8,7 @@ We suggest to decompress the file in the Desktop, to have easy access of it.
 
 ## 2) Launch the installation script:
 
-By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `install_oasys1.2.bat`.
+By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `install_oasys1.3.bat`.
 
 [[images/oasys_launch.png]]
 
@@ -17,7 +17,7 @@ Alternatively, you can open a command prompt and type:
 ```
 cd Desktop\oasys-installation-scripts\Windows
 
-install_oasys1.2
+install_oasys1.3
 ```
 
 If the procedure is correctly executed, Oasys should appear. Click the button "Add-Ons" in the initial form and install the required Add-ons. 
@@ -43,12 +43,17 @@ python -m oasys.canvas
 Known Issues
 ============
 
-Recently, for not yet determined causes, the oasys-srwpy library is not found after the installation and OASYS won't start or some Add-ons are empty. To fix the problem, it is necessary to manually reinstall the library:
+Recently, for not yet determined causes, some internal libraries (i.e. `oasys-srpy` are not found and after the installation and OASYS won't start or some Add-ons are empty. The installation of OASYS takes care of it, but, in case you still have the problem, you can run a dedicated script:
 
-1. open a miniconda3 prompt (Start Menu->Anaconda3 (64 bit)->Anaconda Prompt (Miniconda3)
-2. type: python -m pip uninstall oasys-srwpy (then answer y)
-3. do it again to make sure it is actually uninstalled (some users have a residual old version not properly uninstalled)
-4. type: python -m pip install oasys-srwpy --upgrade
+By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `fix_libraries1.3.bat`.
+
+Alternatively, you can open a command prompt and type:
+
+```
+cd Desktop\oasys-installation-scripts\Windows
+
+fix_libraries1.3
+```
 
 ***
 
