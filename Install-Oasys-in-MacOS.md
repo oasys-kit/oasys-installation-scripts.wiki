@@ -6,7 +6,7 @@
 
 ## 2) Fix the App attributes
 
-**After installing and running the application for the first time, a popup with the message: "Oasys1.2 is damaged and can't be opened. You should move it to the trash." could appear.**
+**After installing and running the application for the first time, a popup with the message: "Oasys1.3 is damaged and can't be opened. You should move it to the trash." could appear.**
 
 To fix the problem, <!--you have different solutions (see [here ](http://www.youtube.com/watch?v=6FF1c_7lnGo) and [here](http://www.youtube.com/watch?v=lIsYMgagJz4)), but -->a quick solution is to open a terminal (Applications-->Utilities-->Terminal):
 
