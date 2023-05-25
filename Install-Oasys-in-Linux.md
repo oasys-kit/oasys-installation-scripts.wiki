@@ -89,3 +89,19 @@ sudo yum install xcb-util-image.x86_64 xcb-util-keysyms.x86_64 xcb-util-renderut
 ```
 
 (courtesy of Dr. Sergio Lordano, LNLS)
+
+***
+
+After starting OASYS you can have this message on the command line:
+
+```
+    from PyQt5.QtNetwork import (
+ImportError: /lib64/libk5crypto.so.3: undefined symbol: EVP_KDF_ctrl, version OPENSSL_1_1_1b
+```
+This error is caused by a conflict between the system and PyQt5. To fix it, rename the library inside miniconda:
+
+```
+mv ~/miniconda3/lib/libk5crypto.so.3 ~/miniconda3/lib/__libk5crypto.so.3 
+```
+Then restart OASYS.
+
