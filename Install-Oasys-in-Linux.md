@@ -101,7 +101,7 @@ ImportError: /lib64/libk5crypto.so.3: undefined symbol: EVP_KDF_ctrl, version OP
 This error is caused by a conflict between the system and PyQt5. To fix it, rename the library inside miniconda:
 
 ```
-mv ~/miniconda3/lib/libk5crypto.so.3 ~/miniconda3/lib/__libk5crypto.so.3 
+mv ~/miniconda3/lib/libcrypto.so.1.1 ~/miniconda3/lib/__libcrypto.so.1.1
 ```
 Then restart OASYS.
 
