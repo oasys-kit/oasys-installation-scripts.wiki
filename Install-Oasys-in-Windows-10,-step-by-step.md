@@ -66,11 +66,15 @@ This for will appear:
 
 <img width="648" alt="Screenshot 2023-05-31 at 10 56 28 AM" src="https://github.com/oasys-kit/oasys-installation-scripts/assets/6713598/5dc79ea9-f7dd-4cb8-baf4-d27f1b45421d">
 
-In the location field type:
+In the "location of the item" field type (do not skip the " characters):
 
+```
 "C:\Users\<user name\Miniconda3\Scripts\activate.bat" & python -m oasys.canvas
+```
 
 then click Next
+
+
 
 ## 7) Install Oasys Add-Ons
 
