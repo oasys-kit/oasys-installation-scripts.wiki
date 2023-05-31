@@ -1,1 +1,66 @@
-bla bla
+## 1) Install Miniconda 3 
+
+Download the Miniconda 3 installer [here](https://repo.continuum.io/miniconda/Miniconda3-py38_4.9.2-Windows-x86_64.exe). Run the executable and install Miniconda 3 in the home folder of your current user: 
+
+'''
+C:\Users\<user name>\Miniconda3
+'''
+
+## 2) Install OASYS
+
+From the start menu, open the program: "Anaconda Prompt (Miniconda 3)". It will open a command prompt configured to run under the proper Miniconda 3 environment.
+
+Execute the following commands in succession:
+
+'''
+pip install pip --upgrade
+'''
+
+(note: ignore the error message on access denied/permissions, it's harmless. To be sure, retype the command and see if pip is declared up to date)
+
+'''
+conda install -c conda-forge xraylib=4.1.2
+'''
+
+(note: this operation will take some minutes)
+
+'''
+pip install oasys1 --upgrade
+'''
+
+DO NOT leave the Anaconda Prompt.
+
+## 3) Check OASYS
+
+From the Anaconda prompt execute the following command:
+
+'''
+python -m oasys.canvas -l4
+'''
+
+Oasys should appear with no add-ons. Close Oasys.
+
+DO NOT leave the Anaconda Prompt.
+
+## 4) Fix and install Oasys libraries
+
+From the Anaconda prompt execute the following commands in succession:
+
+'''
+pip uninstall -y oasys-srwpy
+pip install oasys-srwpy --upgrade
+pip uninstall -y PyQtWebEngine
+pip install PyQtWebEngine==5.14.0
+'''
+
+## 6) Create Oasys Icon
+
+This step is optional, but highly recommended. 
+
+Click the right button of the mouse on an empty point of your desktop. Select New -> Shortcut
+
+
+
+## 7) Install Oasys Add-Ons
+
+
