@@ -85,5 +85,8 @@ If you want, an icon is provided in the installation script folder and you can u
 
 ## 7) Install Oasys Add-Ons
 
-Double click the Oasys shortcut in the desktop and click "Add-Ons" in the welcome form.
+Double click the Oasys shortcut in the desktop and click the button "Add-Ons" in the initial form and install the required Add-ons. 
+
+[[images/welcome2.png]]
+
 
