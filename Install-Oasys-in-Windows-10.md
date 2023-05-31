@@ -43,7 +43,7 @@ python -m oasys.canvas
 ## 4) In case of failure of the script
 
 Some users encounter problems while the script is installing PyQt, that runs into an error and fails.
-The only solution we found so far is to do the installation manually following the instructions here.
+The only solution we found so far is to do the installation manually following the instructions [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-Windows-10,-step-by-step).
 
 Known Issues
 ============
