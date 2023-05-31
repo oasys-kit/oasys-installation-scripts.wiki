@@ -72,10 +72,18 @@ In the "location of the item" field type (do not skip the " characters):
 "C:\Users\<user name\Miniconda3\Scripts\activate.bat" & python -m oasys.canvas
 ```
 
-then click Next
+then click Next, this form will appear: 
 
+<img width="639" alt="Screenshot 2023-05-31 at 11 08 00 AM" src="https://github.com/oasys-kit/oasys-installation-scripts/assets/6713598/7371d262-8ea0-4cc2-8beb-45cde02201e8">
+
+Name the shortcut: `Oasys 1.3`
+
+Click Finish.
+
+If you want, an icon is provided in the installation script folder and you can use it for the newly made shortcut.
 
 
 ## 7) Install Oasys Add-Ons
 
+Double click the Oasys shortcut in the desktop and click "Add-Ons" in the welcome form.
 
