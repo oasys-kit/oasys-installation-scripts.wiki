@@ -62,6 +62,20 @@ fix_libraries1.3
 
 ***
 
+Recently, the Add-on ShadowOui-Advanced-Tools does not install correctly, since the package retrieved by pip is corrupted.
+
+By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `fix_addons1.3.bat`.
+
+Alternatively, you can open a command prompt and type:
+
+```
+cd Desktop\oasys-installation-scripts\Windows
+
+fix_addons1.3
+```
+
+***
+
 High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
 
 
