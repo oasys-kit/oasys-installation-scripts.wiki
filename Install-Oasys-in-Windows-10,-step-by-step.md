@@ -36,7 +36,7 @@ conda install -c conda-forge xraylib=4.1.2
 pip install oasys1 --upgrade
 ```
 
-DO NOT leave the Anaconda Prompt.
+**DO NOT** leave the Anaconda Prompt.
 
 ## 3) Check OASYS
 
@@ -48,7 +48,7 @@ python -m oasys.canvas -l4
 
 Oasys should appear with no add-ons. Close Oasys.
 
-DO NOT leave the Anaconda Prompt.
+**DO NOT** leave the Anaconda Prompt.
 
 ## 4) Fix and install Oasys libraries
 
