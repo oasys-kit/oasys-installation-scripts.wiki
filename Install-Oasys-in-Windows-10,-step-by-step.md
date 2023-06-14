@@ -6,7 +6,7 @@ If you tried the automatic script to install Oasys and it failed, remove Minicon
 C:\Users\<user name>\Miniconda3
 ```
 
-replacing <user name> with the name of your current user.
+replacing ```<user name>``` with the name of your current user.
 
 Download the Miniconda 3 installer [here](https://repo.continuum.io/miniconda/Miniconda3-py38_4.9.2-Windows-x86_64.exe). Run the executable and install Miniconda 3 in the home folder of your current user: 
 
