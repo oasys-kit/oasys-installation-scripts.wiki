@@ -2,7 +2,7 @@
 
 [Oasys1.3](https://anl.box.com/s/esuyqed29d551nt88za1igagjkxfjun9) (MacOS >= 11.0), running on python 3.8.10 (suggested)
 
-[Oasys1.2](https://anl.box.com/s/dkeo08rgexoi7s4ezj5rg34gnqpcrnup) (MacOS >= 10.14), running on python 3.7.3
+[Oasys1.2](https://anl.box.com/s/dkeo08rgexoi7s4ezj5rg34gnqpcrnup) (MacOS >= 10.14), running on python 3.7.3 (deprecated)
 
 ## 2) Fix the App attributes
 
