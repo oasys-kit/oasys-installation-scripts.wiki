@@ -14,7 +14,9 @@ OASYS must be reinstalled:
 **Windows:**  open a Miniconda3 prompt (Start Menu->Anaconda3->Anaconda Prompt (miniconda3)), type `python -m pip install oasys1 –upgrade`
 
 **Mac:** download the app from our [website](https://github.com/oasys-kit/oasys-installation-scripts/wiki/Install-Oasys-in-MacOS) and replace your current one
+
 or
+
 open a terminal and type: `/Applications/Oasys1.3.app/Contents/MacOS/PythonApp -m pip install oasys1 --upgrade`
 
 
