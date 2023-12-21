@@ -3,6 +3,7 @@
 In all supported OSs, on December 20th 2023 morning, OASYS suddenly failed to start. In Linux and Windows, an error message was visible with the last two lines as follow:
 
 `if MAX_VERSION[dist.project_name] is None: return True`
+
 `KeyError: 'SciPy'`
 
 This is due to a modification by Python Package Index, where all the OASYS libraries are stored.
