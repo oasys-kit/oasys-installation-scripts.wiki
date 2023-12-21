@@ -6,7 +6,7 @@ In all supported OSs, on December 20th 2023 morning, OASYS suddenly failed to st
 
 `KeyError: 'SciPy'`
 
-This is due to a modification by Python Package Index, where all the OASYS libraries are stored.
+This is due to a modification made by Python Package Index, where all the OASYS libraries are stored.
 OASYS must be reinstalled:
 
 **Linux:** open a terminal, type `~/miniconda3/bin/python -m pip install oasys1 –upgrade`
