@@ -48,6 +48,18 @@ the only solution we found so far is to do a manual, step-by-step installation, 
 Known Issues
 ============
 
+High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
+
+
+1. Right-click ```C:\Users\<user name>\Miniconda3\python.exe``` and select "Properties"
+2. In the Compatibility tab, Click "Change high DPI settings"
+3. Check "Override high DPI scaling behavior" and select "System (Enhanced)"
+4. Click Ok and then Ok or Apply.
+
+[[images/windows_high_dpi.png]]
+
+***
+
 Recently, for not yet determined causes, some internal libraries (i.e. `oasys-srpy` are not found and after the installation and OASYS won't start or some Add-ons are empty. The installation of OASYS takes care of it, but, in case you still have the problem, you can run a dedicated script:
 
 By using File Explorer, go to the folder `Desktop\oasys-installation-scripts\Windows`, and double-click the executable `fix_libraries1.3.bat`.
@@ -74,14 +86,3 @@ cd Desktop\oasys-installation-scripts\Windows
 fix_addons1.3
 ```
 
-***
-
-High DPI displays may cause some problem to run Oasys. The solution is to override high DPI scaling behavior for the python executable of your Miniconda installation:
-
-
-1. Right-click ```C:\Users\<user name>\Miniconda3\python.exe``` and select "Properties"
-2. In the Compatibility tab, Click "Change high DPI settings"
-3. Check "Override high DPI scaling behavior" and select "System (Enhanced)"
-4. Click Ok and then Ok or Apply.
-
-[[images/windows_high_dpi.png]]
