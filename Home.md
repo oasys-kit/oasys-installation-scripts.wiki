@@ -12,5 +12,6 @@ This wiki contains instructions to install Oasys in your system:
 
 A new version of OASYS has been released and it is currently in BETA version. Try it! Instructions are [here](https://github.com/oasys-kit/OASYS2/wiki)
 
+&nbsp;&nbsp;
 
 ![Oasys_image](https://user-images.githubusercontent.com/6713598/72022315-b9cb8600-3235-11ea-9ea1-869e97097b0f.png)
